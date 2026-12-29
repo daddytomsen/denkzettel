@@ -25,7 +25,7 @@ Die Web-App bekommt Fotos nur, wenn man sie in der iOS-Auswahl antippt. Eine kle
 | Preis | 0 € | 99 US-Dollar im Jahr, Euro-Preis bei der Anmeldung [5] |
 
 ## Aufwand (Schätzung)
-Klein: eine Ansicht, ein Foto-Leser, eine Brücke. Dazu Xcode (auf dem Mac derzeit nicht installiert) und Tests auf dem echten iPhone. Danach fällt nach jeder neuen Ausgabe ein erneutes Aufspielen an, das bei der Web-App von selbst geht.
+Klein: eine Ansicht, ein Foto-Leser, eine Brücke. Xcode 27.3 ist auf dem Mac installiert. Dazu kommen Tests auf dem echten iPhone. Danach fällt nach jeder neuen Ausgabe ein erneutes Aufspielen an, das bei der Web-App von selbst geht.
 
 ## Empfehlung
 Erst entscheiden, wenn die Handauswahl wirklich nervt. Mit kostenlosem Konto lohnt es sich nicht, weil die App jede Woche neu aufgespielt werden muss.
