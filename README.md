@@ -14,7 +14,7 @@ python3 -m http.server 8808
 Dann http://localhost:8808 öffnen.
 
 ## Auf den Home-Bildschirm
-In Safari die Seite öffnen, auf „Teilen“ tippen, „Zum Home-Bildschirm“ wählen.
+In Safari https://daddytomsen.github.io/denkzettel/ öffnen, auf „Teilen“ tippen, „Zum Home-Bildschirm“ wählen.
 
 ## Tägliche Erinnerung mit Kurzbefehle
 1. App „Kurzbefehle“ öffnen, unten „Automation“ wählen, neue Automation „Tageszeit“ anlegen und die Uhrzeit einstellen.

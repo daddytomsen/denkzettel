@@ -25,11 +25,12 @@ Mit der Wahl von A gelten die Vorschläge 1 bis 7 als angenommen.
 - **Gemälde:** acht Aufträge in `bilder/auftraege.md`, noch keines erzeugt. Kosten geschätzt 0,75 Credits je Bild, zusammen 6.
 - **Quellen:** antike Texte, Machiavelli und Nietzsche im Wortlaut nachgeschlagen. Bei den neueren Gedankenexperimenten stammen die Belege aus Nachschlagewerken (Stanford Encyclopedia, Wikipedia), nicht aus den Büchern selbst.
 
+- **Veröffentlichung:** seit 29.12.2026 über GitHub Pages, freigegeben vom Auftraggeber. Öffentlich sind Texte, Bilder, Code und diese Notizen. Commits laufen unter der anonymen GitHub-Adresse, keine Klarnamen in Dateien oder Commits.
+
 ### Geprüft und nicht geprüft
 - Geprüft in Chrome (iPhone- und iPad-Größe, hell, dunkel, große Schrift) und in WebKit auf dem Mac, der Technik hinter Safari.
 - Nicht geprüft: echtes iPhone, Vorlesen und Teilen auf iOS, VoiceOver, Home-Bildschirm. Xcode mit iPhone-Simulator fehlt auf dem Mac.
 
 ### Offen
-- Weg aufs iPhone (öffentlich über GitHub Pages oder privat).
 - Urteil zum Ton nach dem Probelesen.
 - Gemälde erzeugen, ja oder nein.

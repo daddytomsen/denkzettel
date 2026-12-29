@@ -5,7 +5,8 @@ Private Philosophie-App für iPhone und iPad. Reines HTML, CSS und JavaScript mi
 Der vollständige Auftrag steht in `~/Downloads/denkzettel-claude-code-prompt.md`, Entscheidungen in `docs/entscheidungen.md`.
 
 ## Regeln, die immer gelten
-- Nichts veröffentlichen, kein GitHub-Repository anlegen, keine Bilder kostenpflichtig erzeugen, ohne vorher zu fragen.
+- Das Repository ist öffentlich, jeder Push auf `main` geht sofort online (https://daddytomsen.github.io/denkzettel/). Vor jedem Push fragen. Keine Klarnamen, E-Mail-Adressen oder privaten Angaben in Dateien und Commits.
+- Keine Bilder kostenpflichtig erzeugen, ohne vorher zu fragen.
 - Notizen und Fotos bleiben auf dem Gerät und gehören nie ins Repository. Fotos nicht hochladen, keine Bilderkennung.
 - Nicht bauen: Konten, Community, Likes, KI-Chat, Statistik-Seiten, Abzeichen, Benachrichtigungs-Tricks. Nichts von Deepstash übernehmen.
 - Die Sicherheitsregel (CSP) in `index.html` verbietet Inline-Stile. Aussehen gehört in `css/`.
