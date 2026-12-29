@@ -212,7 +212,12 @@ const amphore = still(`${GRUND}<path class="f" d="M166,52H234V64C222,70 220,84 2
   ${[[203, 132, 20], [200, 155, -40], [197, 180, 35], [198, 203, -30], [240, 156, 80], [160, 176, -70]].map(([x, y, w]) => `<g transform="translate(${x} ${y}) rotate(${w})"><path class="f gold" d="M-13,-4H13V4H-13Z"/><path class="skala" d="M-9,0h.1M9,0h.1"/></g>`).join('')}
   <path class="f" d="M306,250L312,232L334,238L340,250Z"/>`);
 
+// Steht für eigene Zettel ohne Foto und für Fotos, die nicht mehr da sind.
+const zettel = still(`${GRUND}<path class="f neu" d="M112,34H246L272,60V238H112Z"/><path class="linie duenn leer" d="M246,34V60H272"/><path class="linie duenn leer" d="${[84, 106, 128, 150].map((y, i) => `M134,${y}q8,-7 16,0t16,0t16,0t16,0${i < 3 ? 't16,0t16,0' : ''}`).join('')}"/>
+  <path class="f" d="M204,170C224,120 262,76 330,48C326,92 298,136 232,158L208,176Z"/><path class="r" d="M212,166C244,126 276,94 318,60M244,142l4,-22M262,122l6,-24M250,148l26,-6M272,128l28,-10"/><path class="linie dick" d="M196,184L208,170"/>`);
+
 export const SZENEN = {
+  zettel,
   'kopf-01': schiff, 'kopf-02': ring, 'kopf-03': bahn, 'kopf-04': tank, 'kopf-05': schleier, 'kopf-06': zimmer, 'kopf-07': mary, 'kopf-08': teleporter,
   'stoa-02': regen, 'stoa-03': bett, 'stoa-05': fels, 'stoa-07': brot, 'stoa-08': schatten, 'zitat-01': sockel, 'zitat-06': fluss, 'zitat-08': amphore,
 };
