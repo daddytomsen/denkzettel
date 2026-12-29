@@ -1,0 +1,23 @@
+[
+  {
+    "id": "stoa",
+    "datei": "stoa.json",
+    "titel": "Stoa ohne Kalenderspruch",
+    "versprechen": "Was die Stoiker wirklich schrieben, bevor es auf Tassen landete.",
+    "fertig": true
+  },
+  {
+    "id": "kopfkino",
+    "datei": "kopfkino.json",
+    "titel": "Kopfkino",
+    "versprechen": "Acht Fälle, die es nicht gibt und die trotzdem keine Ruhe geben.",
+    "fertig": true
+  },
+  {
+    "id": "zitatcheck",
+    "datei": "zitatcheck.json",
+    "titel": "Zitat-Check",
+    "versprechen": "Acht berühmte Sätze und die Frage, wer sie wirklich geschrieben hat.",
+    "fertig": true
+  }
+]

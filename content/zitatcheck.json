@@ -1,0 +1,468 @@
+[
+  {
+    "id": "zitat-01",
+    "typ": "zitatcheck",
+    "pfad": "zitatcheck",
+    "titel": "„Der Zweck heiligt die Mittel“",
+    "text": "Der Satz klebt an Machiavelli wie ein Preisschild. Steht er so im „Fürsten“?",
+    "person": {
+      "name": "Niccolò Machiavelli",
+      "leben": "1469–1527"
+    },
+    "personen": null,
+    "epoche": "neuzeit",
+    "tiefer": [
+      "Im italienischen Original heißt es „si guarda al fine“, man schaut auf den Ausgang. Wer „fine“ mit „Zweck“ übersetzt statt mit „Ende“, ist schon halb beim Kalenderspruch.",
+      "Ganz so unschuldig ist die Stelle trotzdem nicht. Gleich danach rät Machiavelli dem Fürsten, zu siegen und den Staat zu halten. Die Mittel werde man dann schon ehrenhaft finden und allgemein loben. Seine Begründung ist wenig schmeichelhaft: Die Menge lässt sich vom Schein und vom Erfolg einfangen, und auf der Welt gibt es fast nur Menge.",
+      "Das Kapitel handelt davon, ob Fürsten ihr Wort halten müssen. Machiavellis Antwort: Es ist löblich, und es schadet oft. Wichtig ist, so auszusehen. Besonders fromm, empfiehlt er, sollte man wirken. Gemessen daran ist der falsche Satz beinahe ein Kompliment, denn er unterstellt wenigstens einen Zweck."
+    ],
+    "einwand": "Ein Freispruch mit Beigeschmack. Zwischen „Die Leute verzeihen dem Sieger alles“ und „Also sieh zu, dass du siegst“ liegt bei Machiavelli kein ganzer Satz.",
+    "frage": "Welches Mittel hast du schon einmal mit dem Ergebnis entschuldigt?",
+    "quelle": {
+      "werk": "Der Fürst",
+      "stelle": "Kapitel 18"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://standardebooks.org/ebooks/niccolo-machiavelli/the-prince/w-k-marriott/text/chapter-18",
+    "schlagworte": [
+      "Macht",
+      "Moral",
+      "Erfolg"
+    ],
+    "verwandt": [
+      "kopf-02",
+      "zitat-04"
+    ],
+    "wahl": [
+      {
+        "antwort": "Echt",
+        "haken": "Knapp daneben, mit sehr viel Gesellschaft.",
+        "richtig": false
+      },
+      {
+        "antwort": "Untergeschoben",
+        "haken": "Richtig. Das Preisschild gehört an ein anderes Regal.",
+        "richtig": true
+      }
+    ],
+    "aufloesung": "Nein, nicht in diesem Wortlaut. In Kapitel 18 steht etwas Vorsichtigeres: Bei Fürsten, über denen kein Gericht steht, schauen die Leute auf das Ergebnis. Das beschreibt, wie Menschen urteilen. Ein Freibrief ist es noch nicht.",
+    "bild": {
+      "art": "gemaelde",
+      "datei": null,
+      "vordergrund": null,
+      "bewegung": null,
+      "alt": "Ein kleiner König jubelt auf einem hohen, rissigen Sockel, unten jubeln drei Leute zurück. Am Sockel hängt ein Preisschild.",
+      "herkunft": "Platzhalter: eigene Zeichnung, Gemälde folgt",
+      "lizenz": "eigen"
+    }
+  },
+  {
+    "id": "zitat-02",
+    "typ": "zitatcheck",
+    "pfad": "zitatcheck",
+    "titel": "„Ich weiß, dass ich nichts weiß“",
+    "text": "Der berühmteste Satz der Philosophie, und so sympathisch bescheiden. Hat Sokrates das bei Platon wirklich gesagt?",
+    "person": {
+      "name": "Sokrates",
+      "leben": "469–399 v. Chr."
+    },
+    "personen": null,
+    "epoche": "antike",
+    "tiefer": [
+      "Alles beginnt mit einem Orakel. In Delphi heißt es, niemand sei weiser als Sokrates. Der hält das für einen Irrtum und zieht los, um jemanden zu finden, der weiser ist. Er befragt Politiker, dann Dichter, dann Handwerker.",
+      "Bei den Politikern findet er wenig. Die Dichter können ihre eigenen Verse nicht erklären. Die Handwerker verstehen tatsächlich etwas von ihrem Fach und halten sich deshalb leider auch in allen anderen Fragen für zuständig. Dieser Befund ist rund 2400 Jahre alt.",
+      "Der Rundgang macht Sokrates viele Feinde, die er selbst aufzählt, während er vor Gericht um sein Leben redet. Mitten in der Verteidigungsrede schwört er beim Hund, dass die Angesehensten ihm fast die Dümmsten zu sein schienen. Es sitzen einige davon im Publikum. Das Urteil ist bekannt."
+    ],
+    "einwand": "Eine Seite später kommt er dem falschen Zitat doch sehr nahe. Er sei sich bewusst gewesen, sagt er, so gut wie nichts zu verstehen. Das „so gut wie“ hat der Volksmund gestrichen.",
+    "frage": "Bei welchem Thema redest du gern mit, ohne Ahnung zu haben?",
+    "quelle": {
+      "werk": "Platon, Apologie",
+      "stelle": "21d, dazu 22d"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://classics.mit.edu/Plato/apology.html",
+    "schlagworte": [
+      "Wissen",
+      "Bescheidenheit",
+      "Irrtum"
+    ],
+    "verwandt": [
+      "zitat-06",
+      "kopf-07"
+    ],
+    "wahl": [
+      {
+        "antwort": "Echt",
+        "haken": "Das glauben fast alle. Er selbst drückte sich genauer aus.",
+        "richtig": false
+      },
+      {
+        "antwort": "Untergeschoben",
+        "haken": "Stimmt. Wobei die Sache knapper ist, als man denkt.",
+        "richtig": true
+      }
+    ],
+    "aufloesung": "So steht es nicht da. In Platons „Apologie“ vergleicht Sokrates sich mit einem angesehenen Politiker: Der glaubt etwas zu wissen und weiß es nicht. Ich weiß es auch nicht, glaube es aber auch nicht. Bescheiden ist das nur auf den ersten Blick.",
+    "bild": {
+      "art": "fundstueck",
+      "datei": "zitat-02.webp",
+      "vordergrund": "zitat-02-vorne.webp",
+      "bewegung": "tiefe",
+      "fokus": "50% 64%",
+      "alt": "Ein junger Mann beugt sich über eine Mauer und bläst sehr konzentriert eine große Seifenblase auf. Ein Kind schaut zu.",
+      "herkunft": "Jean Siméon Chardin: Soap Bubbles (um 1733–34), The Metropolitan Museum of Art, New York",
+      "link": "https://www.metmuseum.org/art/collection/search/435888",
+      "lizenz": "gemeinfrei (CC0)"
+    }
+  },
+  {
+    "id": "zitat-03",
+    "typ": "zitatcheck",
+    "pfad": "zitatcheck",
+    "titel": "„Du hast Macht über deinen Geist, nicht über äußere Ereignisse“",
+    "text": "Gern in Schönschrift, gern vor Sonnenuntergang, unterschrieben vom römischen Kaiser. Steht das in den „Selbstbetrachtungen“?",
+    "person": {
+      "name": "Marc Aurel",
+      "leben": "121–180 n. Chr."
+    },
+    "personen": null,
+    "epoche": "antike",
+    "tiefer": [
+      "Für diese Karte wurde eine vollständige englische Übersetzung der „Selbstbetrachtungen“ durchsucht. Von Macht über den eigenen Geist und äußeren Ereignissen ist dort in dieser Form nirgends die Rede. Die Sammlung Wikiquote führt den Spruch ebenfalls als nicht auffindbar und nennt als Beispiel ein Erfolgsbuch von 2006.",
+      "Die echte Stelle ist interessanter. Marc Aurel wundert sich dort über Leute, die zur Erholung ans Meer oder in die Berge fahren wollen. Er gibt zu, dass er selbst gern würde. Dann ermahnt er sich: Zurückziehen kannst du dich jederzeit, nämlich in dich selbst, vorausgesetzt, da drin ist aufgeräumt.",
+      "Am Ende schrumpft er das Ganze auf eine Formel, die viel fremder klingt als der Kalenderspruch: Das Weltall ist Verwandlung, das Leben ist Meinung. Damit verkauft man allerdings weniger Notizbücher."
+    ],
+    "einwand": "Wenn der Gedanke stimmt und zu ihm passt, wen stört der Wortlaut? Vielleicht nur Pedanten. Andererseits braucht ein guter Gedanke keinen Kaiser, der für ihn unterschreibt.",
+    "frage": "Welchem Satz glaubst du nur, weil ein großer Name darunter steht?",
+    "quelle": {
+      "werk": "Selbstbetrachtungen",
+      "stelle": "IV, 3 (die echte Stelle)"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://en.wikiquote.org/wiki/Marcus_Aurelius",
+    "schlagworte": [
+      "Kontrolle",
+      "Fälschung",
+      "Gelassenheit"
+    ],
+    "verwandt": [
+      "stoa-01",
+      "stoa-02"
+    ],
+    "wahl": [
+      {
+        "antwort": "Echt",
+        "haken": "Es klingt so sehr nach ihm, dass kaum jemand nachschlägt.",
+        "richtig": false
+      },
+      {
+        "antwort": "Untergeschoben",
+        "haken": "Richtig. Der Kaiser war es nicht, jedenfalls nicht so.",
+        "richtig": true
+      }
+    ],
+    "aufloesung": "In keiner bekannten Übersetzung. Der Gedanke passt zu ihm, der Wortlaut ist vermutlich modern. Am nächsten kommt Buch IV, Abschnitt 3: Die Dinge berühren die Seele nicht, sie stehen draußen, und die Unruhe kommt allein aus der Meinung drinnen.",
+    "bild": {
+      "art": "fundstueck",
+      "datei": "zitat-03.webp",
+      "vordergrund": "zitat-03-vorne.webp",
+      "bewegung": "tiefe",
+      "fokus": "50% 60%",
+      "alt": "Eine junge Frau sitzt mit geschlossenen Augen am Tisch, den Kopf in die Hand gestützt. Hinter ihr steht die Tür zu einem leeren, aufgeräumten Zimmer offen.",
+      "herkunft": "Johannes Vermeer: A Maid Asleep (um 1656–57), The Metropolitan Museum of Art, New York",
+      "link": "https://www.metmuseum.org/art/collection/search/437878",
+      "lizenz": "gemeinfrei (CC0)"
+    }
+  },
+  {
+    "id": "zitat-04",
+    "typ": "zitatcheck",
+    "pfad": "zitatcheck",
+    "titel": "„Ich missbillige, was du sagst, aber …“",
+    "text": "… ich werde bis zum Tod dein Recht verteidigen, es zu sagen.“ Kein Festvortrag über Meinungsfreiheit kommt ohne aus. Stammt das von Voltaire?",
+    "person": {
+      "name": "Voltaire",
+      "leben": "1694–1778"
+    },
+    "personen": null,
+    "epoche": "neuzeit",
+    "tiefer": [
+      "Anlass war ein Buch des Philosophen Helvétius, das 1758 verboten und öffentlich verbrannt wurde. Voltaire mochte es nicht besonders, fand die Aufregung aber lächerlich. So viel Lärm um ein Omelett, soll er gerufen haben. Hall wollte erklären, wie er zu der Sache stand, und fand dafür den Satz, der heute auf Sockeln steht.",
+      "Hall veröffentlichte damals unter dem ziemlich männlich klingenden Namen S. G. Tallentyre. Die Frau, die den berühmtesten Voltaire-Satz schrieb, stand also nicht einmal unter ihrem eigenen Buch.",
+      "1939 fragte ein Forscher bei ihr nach. Sie antwortete, der Satz sei von ihr und hätte keine Anführungszeichen bekommen dürfen, und sie bat um Entschuldigung. Ihr Buch war da schon über dreißig Jahre alt, und der Satz hatte längst einen eigenen Pass."
+    ],
+    "einwand": "Voltaire lebte nicht immer nach diesem Satz. Gegen Rousseau veröffentlichte er ohne Namen ein Pamphlet und plauderte darin aus, dass der seine Kinder weggegeben hatte. Hall hat ihm also außer den Worten auch etwas Größe geliehen.",
+    "frage": "Wessen Recht zu reden verteidigst du nur mit Zähneknirschen?",
+    "quelle": {
+      "werk": "Hall (S. G. Tallentyre): The Friends of Voltaire (1906)",
+      "stelle": "Kapitel über Helvétius"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://quoteinvestigator.com/2015/06/01/defend-say/",
+    "schlagworte": [
+      "Meinungsfreiheit",
+      "Fälschung",
+      "Toleranz"
+    ],
+    "verwandt": [
+      "zitat-05",
+      "zitat-01"
+    ],
+    "wahl": [
+      {
+        "antwort": "Echt",
+        "haken": "So steht es in unzähligen Reden. In seinen Werken steht es nicht.",
+        "richtig": false
+      },
+      {
+        "antwort": "Untergeschoben",
+        "haken": "Richtig. Die Autorin hieß Evelyn und lebte gut hundert Jahre später.",
+        "richtig": true
+      }
+    ],
+    "aufloesung": "Geschrieben hat es Evelyn Beatrice Hall, 1906, in einem Buch über Voltaire und seine Freunde. Sie wollte seine Haltung zusammenfassen und setzte Anführungszeichen. Der Rest ist Geschichte.",
+    "bild": {
+      "art": "fundstueck",
+      "datei": "zitat-04.webp",
+      "vordergrund": null,
+      "bewegung": "fahrt",
+      "fokus": "50% 35%",
+      "alt": "Kupferstich einer Bauernschlägerei: Männer holen aus, einer liegt am Boden, dazwischen eine Frau mit entsetztem Blick.",
+      "herkunft": "Sebald Beham: The Peasants' Brawl (16. Jahrhundert), Ausschnitt, The Metropolitan Museum of Art, New York",
+      "link": "https://www.metmuseum.org/art/collection/search/417968",
+      "lizenz": "gemeinfrei (CC0)"
+    }
+  },
+  {
+    "id": "zitat-05",
+    "typ": "zitatcheck",
+    "pfad": "zitatcheck",
+    "titel": "„Wir sind, was wir wiederholt tun“",
+    "text": "Hängt in Fitnessstudios, gern neben dem Spiegel. Ist das von Aristoteles?",
+    "person": {
+      "name": "Aristoteles",
+      "leben": "384–322 v. Chr."
+    },
+    "personen": null,
+    "epoche": "antike",
+    "tiefer": [
+      "Aristoteles denkt nicht an Klimmzüge, sondern an Handwerk und Musik. Baumeister wird man durch Bauen, Lyraspieler durch Lyraspielen. Genauso wird man gerecht, indem man Gerechtes tut, und mutig, indem man Mutiges tut. Einen Charakter hat man demnach nicht, man übt ihn.",
+      "Das hat einen Haken, den Aristoteles gleich mitliefert: Durch Lyraspielen wird man auch ein schlechter Lyraspieler. Üben macht zuverlässig, aber nicht zuverlässig besser. Es kommt darauf an, was man wiederholt, und deshalb sollen sich nach seiner Meinung sogar die Gesetzgeber um die Gewohnheiten der Bürger kümmern.",
+      "Es bleibt ein hübsches Henne-Ei-Problem. Wie soll jemand gerecht handeln, der es erst noch werden muss? Aristoteles sieht es selbst und bespricht es ein paar Seiten weiter. Kurz gesagt: Am Anfang macht man es nach, später meint man es."
+    ],
+    "einwand": "Dann klebt das falsche Etikett immerhin auf der richtigen Flasche. Wer Durant zitiert und Aristoteles darunter schreibt, irrt sich im Namen und trifft die Lehre.",
+    "frage": "Was tust du so oft, dass man dich daran erkennen würde?",
+    "quelle": {
+      "werk": "Aristoteles: Nikomachische Ethik (die echte Lehre)",
+      "stelle": "II, 1"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+    "schlagworte": [
+      "Gewohnheit",
+      "Tugend",
+      "Fälschung"
+    ],
+    "verwandt": [
+      "stoa-03",
+      "zitat-04"
+    ],
+    "wahl": [
+      {
+        "antwort": "Echt",
+        "haken": "Die Idee ja, der Satz nein.",
+        "richtig": false
+      },
+      {
+        "antwort": "Untergeschoben",
+        "haken": "Richtig. Der Satz ist jünger als das Fitnessstudio.",
+        "richtig": true
+      }
+    ],
+    "aufloesung": "Der Satz stammt von Will Durant. Der fasste 1926 in seiner Philosophiegeschichte zusammen, was Aristoteles über Tugend sagt. Die Zusammenfassung war so gut, dass man sie für das Original hielt.",
+    "bild": {
+      "art": "fundstueck",
+      "datei": "zitat-05.webp",
+      "vordergrund": null,
+      "bewegung": "fahrt",
+      "fokus": "50% 4%",
+      "alt": "Zwei Tänzerinnen üben an der Stange, eine hat das Bein hochgelegt. Der Rest des Saals ist leer.",
+      "herkunft": "Edgar Degas: Dancers Practicing at the Barre (1877), The Metropolitan Museum of Art, New York",
+      "link": "https://www.metmuseum.org/art/collection/search/436139",
+      "lizenz": "gemeinfrei (CC0)"
+    }
+  },
+  {
+    "id": "zitat-06",
+    "typ": "zitatcheck",
+    "pfad": "zitatcheck",
+    "titel": "„Alles fließt“",
+    "text": "Zwei Wörter, eine ganze Philosophie, auf Griechisch „panta rhei“. Hat Heraklit sie geschrieben?",
+    "person": {
+      "name": "Heraklit",
+      "leben": "um 500 v. Chr."
+    },
+    "personen": null,
+    "epoche": "antike",
+    "tiefer": [
+      "Man muss den echten Satz zweimal lesen. Da steht nicht, dass alles sich ändert. Da steht, dass das Wasser sich ändert und die Flüsse dieselben sind. Der Rhein ist nur deshalb der Rhein, weil ständig neues Wasser kommt. Bliebe es stehen, wäre er ein See.",
+      "Heraklit interessiert sich also für etwas Verzwicktes: Manches bleibt genau dadurch gleich, dass es sich verändert. Flammen sind so, Vereine auch, und du ebenfalls.",
+      "Bekannt wurde die einfachere Fassung. Platon erzählt, Heraklit vergleiche alles mit einem Strom, in den man nicht zweimal steigen könne. Das ist griffig, und aus griffig wurde „Alles fließt“. In der Antike hatte Heraklit übrigens den Beinamen „der Dunkle“. Der Spruch auf dem Badezimmerschild ist das Einzige an ihm, was sofort jeder versteht, und ausgerechnet der ist nicht von ihm."
+    ],
+    "einwand": "Von Heraklits Buch sind nur Bruchstücke übrig. Dass ein Satz fehlt, beweist nicht, dass er ihn nie geschrieben hat. Untergeschoben heißt hier: Es gibt keinen Beleg.",
+    "frage": "Was an dir ist gleich geblieben, gerade weil sich der Rest geändert hat?",
+    "quelle": {
+      "werk": "Fragment B 12, dazu Platon, Kratylos",
+      "stelle": "402a"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://plato.stanford.edu/entries/heraclitus/",
+    "schlagworte": [
+      "Veränderung",
+      "Identität",
+      "Fluss"
+    ],
+    "verwandt": [
+      "kopf-01",
+      "zitat-02"
+    ],
+    "wahl": [
+      {
+        "antwort": "Echt",
+        "haken": "In dem, was von ihm erhalten ist, fehlt der Satz.",
+        "richtig": false
+      },
+      {
+        "antwort": "Untergeschoben",
+        "haken": "Richtig. Heraklit war schwieriger, und zwar mit Absicht.",
+        "richtig": true
+      }
+    ],
+    "aufloesung": "In den erhaltenen Bruchstücken steht die Formel nicht, sie taucht erst bei Späteren auf. Schon Platon lässt Heraklit sagen, alles bewege sich und nichts bleibe. Heraklits eigener Fluss-Satz ist kniffliger: Wer in dieselben Flüsse steigt, dem strömt anderes und wieder anderes Wasser zu.",
+    "bild": {
+      "art": "gemaelde",
+      "datei": null,
+      "vordergrund": null,
+      "bewegung": null,
+      "alt": "Ein Mann setzt vom Ufer einen Fuß in einen Fluss. Das Wasser zieht vorbei, der Stein darin bleibt liegen.",
+      "herkunft": "Platzhalter: eigene Zeichnung, Gemälde folgt",
+      "lizenz": "eigen"
+    }
+  },
+  {
+    "id": "zitat-07",
+    "typ": "zitatcheck",
+    "pfad": "zitatcheck",
+    "titel": "„Gott ist tot“",
+    "text": "Drei Wörter, die auf jede Toilettenwand passen. Hat Nietzsche das wirklich geschrieben, oder hat man es ihm angehängt?",
+    "person": {
+      "name": "Friedrich Nietzsche",
+      "leben": "1844–1900"
+    },
+    "personen": null,
+    "epoche": "neuzeit",
+    "tiefer": [
+      "Der Mann mit der Laterne predigt keinen Gläubigen. Auf dem Markt stehen lauter Leute, die ohnehin nicht an Gott glauben, und sie finden ihn sehr komisch. Hat er sich verlaufen, fragen sie, wie ein Kind? Ist er ausgewandert?",
+      "Genau die meint er. Gott ist tot, ruft er, und wir haben ihn getötet. Dann zählt er auf, was damit alles den Halt verliert. Die Ungläubigen haben etwas Ungeheures getan und noch gar nicht bemerkt, dass jetzt auch oben und unten fraglich sind. Am Ende wirft der Mann seine Laterne auf den Boden und stellt fest, dass er zu früh gekommen ist.",
+      "Im älteren Abschnitt 108 steht das ruhigere Bild. Nach dem Tod des Buddha habe man noch jahrhundertelang seinen Schatten in einer Höhle gezeigt. So werde es mit Gott auch gehen, schreibt Nietzsche. Mit dem Schatten haben wir dann noch zu tun."
+    ],
+    "einwand": "Die Nachricht war womöglich verfrüht. Milliarden Menschen glauben weiter, und auch wer es nicht tut, kommt oft ganz ohne Abgrund durch den Tag. Vielleicht hielt Nietzsche das Loch für größer, als es ist.",
+    "frage": "Was ist aus deinem Leben verschwunden und wirft immer noch Schatten?",
+    "quelle": {
+      "werk": "Die fröhliche Wissenschaft",
+      "stelle": "§ 108 und § 125"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://www.nietzschesource.org/eKGWB/FW-125",
+    "schlagworte": [
+      "Religion",
+      "Sinn",
+      "Verlust"
+    ],
+    "verwandt": [
+      "zitat-08",
+      "zitat-02"
+    ],
+    "wahl": [
+      {
+        "antwort": "Echt",
+        "haken": "Richtig. Aber hast du den Ton im Ohr, in dem er es schrieb?",
+        "richtig": true
+      },
+      {
+        "antwort": "Untergeschoben",
+        "haken": "Diesmal nicht. Der Satz ist echt, sogar mehrfach.",
+        "richtig": false
+      }
+    ],
+    "aufloesung": "Echt. Der Satz steht in der „Fröhlichen Wissenschaft“, zuerst in Abschnitt 108, berühmt durch Abschnitt 125. Dort rennt ein Mann am hellen Vormittag mit einer Laterne über den Markt und ruft, er suche Gott. Ein Siegesschrei klingt anders.",
+    "bild": {
+      "art": "fundstueck",
+      "datei": "zitat-07.webp",
+      "vordergrund": null,
+      "bewegung": "fahrt",
+      "fokus": "50% 82%",
+      "alt": "Das Innere einer hohen, hellen Kirche. Kaum jemand ist da, zwei Kinder stehen an einer Säule, der Boden ist aufgerissen.",
+      "herkunft": "Emanuel de Witte: Interior of the Oude Kerk, Delft (wohl 1650), The Metropolitan Museum of Art, New York",
+      "link": "https://www.metmuseum.org/art/collection/search/438490",
+      "lizenz": "gemeinfrei (CC0)"
+    }
+  },
+  {
+    "id": "zitat-08",
+    "typ": "zitatcheck",
+    "pfad": "zitatcheck",
+    "titel": "„Was mich nicht umbringt, macht mich stärker“",
+    "text": "Popsongs, Tattoos, Trainerkabinen. Das kann doch unmöglich ein Philosoph geschrieben haben. Oder?",
+    "person": {
+      "name": "Friedrich Nietzsche",
+      "leben": "1844–1900"
+    },
+    "personen": null,
+    "epoche": "neuzeit",
+    "tiefer": [
+      "Die „Sprüche und Pfeile“ sind 44 kurze Spitzen, viele davon Scherze, Fallen oder Bosheiten. Wer eine herauszieht und einrahmt, hat meist den Witz draußen gelassen. Direkt auf unseren Satz folgt der Rat, sich selbst zu helfen, dann helfe einem auch jeder andere. Nietzsche nennt das spöttisch das Prinzip der Nächstenliebe.",
+      "Er wusste, wovon er schrieb. Jahrelang plagten ihn Kopfschmerzen, Erbrechen und schlechte Augen, seine Professur in Basel musste er deshalb aufgeben. Dass Krankheit einen Blick schärfen kann, war für ihn Erfahrung. So gelesen ist der Satz eher eine Notiz an sich selbst als ein Rat an die Kundschaft.",
+      "Das Ende der Geschichte macht den Satz trotzdem schwer erträglich. Anfang Januar 1889 brach Nietzsche in Turin zusammen. Er lebte noch elf Jahre, pflegebedürftig und ohne ein weiteres Buch. Umgebracht hat es ihn nicht."
+    ],
+    "einwand": "Vieles, was nicht umbringt, macht einfach nur müde, krank oder misstrauisch. Der Satz stammt von einem, der von sich spricht. Als Trost für andere taugt er schlecht, und als Vorwurf überhaupt nicht.",
+    "frage": "Was hat dich nicht umgebracht und dich trotzdem nur Kraft gekostet?",
+    "quelle": {
+      "werk": "Götzen-Dämmerung",
+      "stelle": "Sprüche und Pfeile 8"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://www.nietzschesource.org/eKGWB/GD-Sprueche-8",
+    "schlagworte": [
+      "Leid",
+      "Stärke",
+      "Krankheit"
+    ],
+    "verwandt": [
+      "stoa-05",
+      "zitat-07"
+    ],
+    "wahl": [
+      {
+        "antwort": "Echt",
+        "haken": "Richtig. Wort für Wort, sogar kürzer als im Popsong.",
+        "richtig": true
+      },
+      {
+        "antwort": "Untergeschoben",
+        "haken": "Doch, hat er. Wort für Wort.",
+        "richtig": false
+      }
+    ],
+    "aufloesung": "Echt. Der Satz steht 1889 in der „Götzen-Dämmerung“, Sprüche und Pfeile, Nummer 8. Davor steht allerdings eine Überschrift, die auf keinem Oberarm landet: „Aus der Kriegsschule des Lebens“.",
+    "bild": {
+      "art": "gemaelde",
+      "datei": null,
+      "vordergrund": null,
+      "bewegung": null,
+      "alt": "Ein alter Tonkrug mit vielen Rissen, zusammengehalten von Metallklammern. Eine Scherbe liegt daneben.",
+      "herkunft": "Platzhalter: eigene Zeichnung, Gemälde folgt",
+      "lizenz": "eigen"
+    }
+  }
+]

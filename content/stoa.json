@@ -1,0 +1,376 @@
+[
+  {
+    "id": "stoa-01",
+    "typ": "gedanke",
+    "pfad": "stoa",
+    "titel": "Sortier erst mal zwei Haufen",
+    "text": "Epiktet war Sklave, bevor er Lehrer wurde. Vielleicht beginnt sein Handbüchlein deshalb so knapp: Manches liegt in unserer Macht, anderes nicht. Auf den ersten Haufen kommen deine Urteile, deine Wünsche, dein Tun. Auf den zweiten kommen Körper, Besitz, Ruf und Posten. Lies die zweite Liste ruhig noch einmal. Ja, auch dein eigener Körper gehört dorthin. Wer das verwechselt, sagt Epiktet, wird klagen und auf Götter und Menschen schimpfen.",
+    "person": {
+      "name": "Epiktet",
+      "leben": "ca. 50–135 n. Chr."
+    },
+    "personen": null,
+    "epoche": "antike",
+    "tiefer": [
+      "Die Einteilung klingt harmlos, bis man sie ernst nimmt. Fast alles, worum sich ein gewöhnlicher Tag dreht, liegt auf dem zweiten Haufen: ob der Zug kommt, was die Leute denken, ob der Rücken hält. Epiktet verlangt keine Verachtung für diese Dinge. Er rät nur, sie nicht für Eigentum zu halten.",
+      "Sein Versprechen ist unverschämt groß. Wer richtig sortiert, den kann niemand zwingen, niemand hindern, niemand verletzen. Er hat nicht einmal Feinde. Das steht wirklich so im ersten Kapitel, gleich neben der Warnung, dass man etwas so Großes nicht nebenbei bekommt.",
+      "Geschrieben hat Epiktet davon übrigens kein Wort. Sein Schüler Arrian hielt den Unterricht fest, und das Handbüchlein ist der Auszug daraus. Wir lesen also den Spickzettel zu einem Lehrer, den wir nur aus zweiter Hand kennen."
+    ],
+    "einwand": "Die Grenze ist unscharf. Auf deine Gesundheit hast du Einfluss, bloß keine Garantie. Und wer ein Unrecht vorschnell auf den zweiten Haufen legt, lässt es dort liegen. Epiktets Sortierung kann auch eine sehr elegante Ausrede sein.",
+    "frage": "Was liegt bei dir seit Wochen auf dem falschen Haufen?",
+    "quelle": {
+      "werk": "Handbüchlein der Moral",
+      "stelle": "1"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://classics.mit.edu/Epictetus/epicench.html",
+    "schlagworte": [
+      "Freiheit",
+      "Kontrolle",
+      "Gelassenheit"
+    ],
+    "verwandt": [
+      "stoa-02",
+      "zitat-03"
+    ],
+    "wahl": null,
+    "aufloesung": null,
+    "bild": {
+      "art": "fundstueck",
+      "datei": "stoa-01.webp",
+      "vordergrund": null,
+      "bewegung": "fahrt",
+      "fokus": "50% 62%",
+      "alt": "Ein Dreimaster zerbricht im Sturm. Auf einem Felsen reißen Schiffbrüchige die Arme hoch, ein kleines Boot treibt zwischen den Wellen.",
+      "herkunft": "Jean Pillement: A Shipwreck in a Storm (1782), The Metropolitan Museum of Art, New York",
+      "link": "https://www.metmuseum.org/art/collection/search/437292",
+      "lizenz": "gemeinfrei (CC0)"
+    }
+  },
+  {
+    "id": "stoa-02",
+    "typ": "gedanke",
+    "pfad": "stoa",
+    "titel": "Die Dinge können nichts dafür",
+    "text": "Ein Kratzer im Auto. Für dich ein verdorbener Tag, für den Nachbarn ein Kratzer, für das Auto gar nichts. Epiktet hätte das nicht gewundert: Uns beunruhigen die Dinge nie selbst, immer nur unsere Meinungen über sie. Sein eigenes Beispiel ist eine Nummer größer, nämlich der Tod. Wäre der an sich schrecklich, hätte auch Sokrates sich gefürchtet. Der trank den Becher aber recht gelassen. Also steckt der Schrecken in der Meinung.",
+    "person": {
+      "name": "Epiktet",
+      "leben": "ca. 50–135 n. Chr."
+    },
+    "personen": null,
+    "epoche": "antike",
+    "tiefer": [
+      "Epiktet liefert gleich eine Prüfung in drei Stufen mit. Wer nichts gelernt hat, gibt anderen die Schuld an seinem Elend. Wer gerade anfängt, gibt sie sich selbst. Wer fertig ist, beschuldigt niemanden mehr, auch sich nicht.",
+      "Die mittlere Stufe ist die gemeine. Man hat verstanden, dass es am eigenen Urteil liegt, und macht sich daraus sofort den nächsten Vorwurf. Viele Ratgeber hören genau dort auf.",
+      "Fast zweitausend Jahre später wurde aus dem Satz eine Behandlung. Der Psychologe Albert Ellis, einer der Väter der kognitiven Verhaltenstherapie, berief sich ausdrücklich auf Epiktet: Zwischen Ereignis und Gefühl sitzt ein Gedanke, und mit dem kann man reden. Nicht jeder Schmerz ist damit ein Denkfehler. Aber die Frage lohnt sich, welcher Satz im Kopf gerade mitläuft."
+    ],
+    "einwand": "Zahnschmerzen warten nicht auf eine Meinung. Und wer einer Trauernden erklärt, ihr Problem sei ihr Urteil, kann sich auf Epiktet berufen und sagt trotzdem etwas Dummes.",
+    "frage": "Welcher Satz im Kopf hat dich zuletzt mehr geärgert als der Anlass?",
+    "quelle": {
+      "werk": "Handbüchlein der Moral",
+      "stelle": "5"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://classics.mit.edu/Epictetus/epicench.html",
+    "schlagworte": [
+      "Urteil",
+      "Angst",
+      "Tod"
+    ],
+    "verwandt": [
+      "stoa-01",
+      "stoa-08"
+    ],
+    "wahl": null,
+    "aufloesung": null,
+    "bild": {
+      "art": "gemaelde",
+      "datei": null,
+      "vordergrund": null,
+      "bewegung": null,
+      "alt": "Eine Regenwolke, darunter zwei Menschen: Der eine tanzt mit erhobenen Armen, der andere duckt sich.",
+      "herkunft": "Platzhalter: eigene Zeichnung, Gemälde folgt",
+      "lizenz": "eigen"
+    }
+  },
+  {
+    "id": "stoa-03",
+    "typ": "gedanke",
+    "pfad": "stoa",
+    "titel": "Der Kaiser will nicht aufstehen",
+    "text": "Der mächtigste Mann der Welt liegt im Bett und verhandelt mit sich selbst. Steh auf, du hast als Mensch zu tun. Aber hier ist es angenehmer. Bist du dafür geboren, dich unter Decken warm zu halten? Sieh dir Ameisen, Spinnen und Bienen an, die erledigen auch ihren Teil. Man muss sich doch ausruhen. Muss man, nur bist du über das Maß längst hinaus. Dieses Streitgespräch hat Marc Aurel in sein Notizbuch geschrieben.",
+    "person": {
+      "name": "Marc Aurel",
+      "leben": "121–180 n. Chr."
+    },
+    "personen": null,
+    "epoche": "antike",
+    "tiefer": [
+      "Das Notizbuch heißt heute „Selbstbetrachtungen“ und war vermutlich nie für uns bestimmt. Das erklärt den Ton. Hier belehrt niemand ein Publikum, hier redet einer auf sich ein, und der andere hat ziemlich gute Argumente.",
+      "Auffällig ist, womit der Kaiser sich nicht aus dem Bett holt. Vom Reich steht da nichts, von Terminen auch nicht. Er nimmt Pflanzen, Vögel und Bienen: Jedes Wesen tut, wozu es da ist. Dann stichelt er. Wer sein Handwerk liebt, vergisst darüber Waschen und Essen. Der Drechsler nimmt seine Drehbank ernster als du dein eigenes Leben.",
+      "Ob das geholfen hat, verrät er nicht. Mit diesem Morgen beginnt das fünfte Buch, und bis zum zwölften gibt er sich immer wieder dieselben Ratschläge. Man wiederholt selten, was längst sitzt."
+    ],
+    "einwand": "Bienen haben keine Wahl. Aus dem, was sie tun, folgt noch lange nicht, was du sollst. Vielleicht gehört Liegenbleiben ja zu den Dingen, für die ein Mensch gemacht ist.",
+    "frage": "Wofür würdest du morgen freiwillig aufstehen?",
+    "quelle": {
+      "werk": "Selbstbetrachtungen",
+      "stelle": "V, 1"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://classics.mit.edu/Antoninus/meditations.5.five.html",
+    "schlagworte": [
+      "Morgen",
+      "Pflicht",
+      "Trägheit"
+    ],
+    "verwandt": [
+      "stoa-04",
+      "zitat-05"
+    ],
+    "wahl": null,
+    "aufloesung": null,
+    "bild": {
+      "art": "gemaelde",
+      "datei": null,
+      "vordergrund": null,
+      "bewegung": null,
+      "alt": "Ein großes Bett mit einem Deckenberg, aus dem nur ein Fuß schaut. Am Bettpfosten hängt schief ein Kranz, unten marschieren Ameisen vorbei, manche tragen etwas.",
+      "herkunft": "Platzhalter: eigene Zeichnung, Gemälde folgt",
+      "lizenz": "eigen"
+    }
+  },
+  {
+    "id": "stoa-04",
+    "typ": "gedanke",
+    "pfad": "stoa",
+    "titel": "Heute triffst du Nervensägen",
+    "text": "Noch vor dem Frühstück geht Marc Aurel die Liste durch: Heute begegne ich Wichtigtuern, Undankbaren, Angebern, Betrügern, Neidern und Ungeselligen. Klingt nach schlechter Laune, ist aber Vorbereitung. Wer damit rechnet, fällt nicht aus allen Wolken. Dann kommt die Wendung: Diese Leute sind mit ihm verwandt, vom selben Verstand. Und Verwandte sollen zusammenarbeiten, schreibt er, wie Füße, Hände, Augenlider und die obere und untere Zahnreihe.",
+    "person": {
+      "name": "Marc Aurel",
+      "leben": "121–180 n. Chr."
+    },
+    "personen": null,
+    "epoche": "antike",
+    "tiefer": [
+      "Der Kaiser hätte schwierige Leute einfach entfernen lassen können. Stattdessen schreibt er sich eine Gebrauchsanweisung für den Umgang mit ihnen. Sie hat drei Teile, und keiner davon handelt davon, wie man die anderen ändert.",
+      "Erstens: Sie tun es aus Unwissen. Wer Gut und Böse verwechselt, greift eben daneben. Zweitens: Schaden können sie mir nicht, denn zu etwas Hässlichem kann mich nur einer machen, nämlich ich. Drittens: Zorn auf Verwandte ist widernatürlich, etwa wie ein Streit zwischen linker und rechter Hand.",
+      "Das schönste Bild sind die Zahnreihen. Sie arbeiten zusammen, indem sie aufeinandertreffen. Marc Aurel verspricht sich also keinen harmonischen Tag. Er rechnet mit Reibung und beschließt, dass sie zum Kauen dazugehört. Dann steht er vermutlich auf und geht zu den Wichtigtuern."
+    ],
+    "einwand": "Wer schon vor dem Frühstück mit Betrügern rechnet, findet bis zum Mittag welche. Und wer Unverschämtheit immer mit Unwissen entschuldigt, macht es den Unverschämten sehr bequem.",
+    "frage": "Für wen bist du heute die Nervensäge?",
+    "quelle": {
+      "werk": "Selbstbetrachtungen",
+      "stelle": "II, 1"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://classics.mit.edu/Antoninus/meditations.2.two.html",
+    "schlagworte": [
+      "Mitmenschen",
+      "Ärger",
+      "Geduld"
+    ],
+    "verwandt": [
+      "stoa-03",
+      "stoa-05"
+    ],
+    "wahl": null,
+    "aufloesung": null,
+    "bild": {
+      "art": "fundstueck",
+      "datei": "stoa-04.webp",
+      "vordergrund": null,
+      "bewegung": "fahrt",
+      "fokus": "50% 55%",
+      "alt": "Eine laute Gesellschaft auf einer Terrasse: Musik, Wein, ein Kind mit Hund, alle reden durcheinander, und eine Frau in Blau schaut dich an.",
+      "herkunft": "Jan Steen: Merry Company on a Terrace (um 1670), The Metropolitan Museum of Art, New York",
+      "link": "https://www.metmuseum.org/art/collection/search/437749",
+      "lizenz": "gemeinfrei (CC0)"
+    }
+  },
+  {
+    "id": "stoa-05",
+    "typ": "gedanke",
+    "pfad": "stoa",
+    "titel": "Das Hindernis wird der Weg",
+    "text": "Ein Fels liegt auf der Straße. Du kannst fluchen, umkehren oder klettern lernen. Marc Aurel notiert dazu: Mein Handeln kann man behindern, meine Haltung nicht. Denn der Geist dreht jedes Hindernis um und macht es zum Material. Was im Weg steht, wird der Weg. Gemeint sind vor allem lästige Menschen. Die zählt er in derselben Notiz zu den Dingen, die ihm gleichgültig sein dürfen, zusammen mit Sonne, Wind und wilden Tieren.",
+    "person": {
+      "name": "Marc Aurel",
+      "leben": "121–180 n. Chr."
+    },
+    "personen": null,
+    "epoche": "antike",
+    "tiefer": [
+      "Der Satz hat Karriere gemacht. Auf Motivationspostern bedeutet er ungefähr: Jede Krise ist eine Chance. Bei Marc Aurel steht nichts davon, dass der Fels am Ende Gewinn abwirft.",
+      "Er denkt an einen stoischen Trick, das Planen mit Vorbehalt. Ich segle morgen, falls nichts dazwischenkommt. Kommt etwas dazwischen, ist der Plan geplatzt, aber die Absicht nicht. Wer helfen wollte und nicht darf, kann immer noch geduldig sein. Wer recht hatte und verliert, kann immer noch anständig verlieren. Daraus wird der neue Weg, und er führt womöglich ganz woandershin.",
+      "Im selben Absatz steht auch das Gegenstück, das auf keinem Poster landet: Der Mensch ist mir das Allernächste, soweit ich ihm Gutes tun und ihn ertragen soll. Erst wenn er mich davon abhält, wird er zu Wetter."
+    ],
+    "einwand": "Manche Hindernisse sind einfach Hindernisse. Wer jeden Felsen zur Übung erklärt, vergisst nachzusehen, wer ihn dort hingelegt hat.",
+    "frage": "Welches Hindernis war auch im Rückblick zu nichts gut?",
+    "quelle": {
+      "werk": "Selbstbetrachtungen",
+      "stelle": "V, 20"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://classics.mit.edu/Antoninus/meditations.5.five.html",
+    "schlagworte": [
+      "Widerstand",
+      "Haltung",
+      "Plan"
+    ],
+    "verwandt": [
+      "stoa-04",
+      "zitat-08"
+    ],
+    "wahl": null,
+    "aufloesung": null,
+    "bild": {
+      "art": "gemaelde",
+      "datei": null,
+      "vordergrund": null,
+      "bewegung": null,
+      "alt": "In einen Felsen, der den Weg versperrt, sind Stufen gehauen. Jemand steigt hinauf.",
+      "herkunft": "Platzhalter: eigene Zeichnung, Gemälde folgt",
+      "lizenz": "eigen"
+    }
+  },
+  {
+    "id": "stoa-06",
+    "typ": "gedanke",
+    "pfad": "stoa",
+    "titel": "Das Leben ist lang genug",
+    "text": "Alle klagen, das Leben sei zu kurz, sogar die Ärzte: Die Kunst ist lang, das Leben kurz. Seneca hält dagegen. Wir bekommen kein kurzes Leben, wir machen es kurz. Er vergleicht es mit einem Vermögen. Beim schlechten Verwalter ist der größte Reichtum im Nu verschwunden, beim guten wächst auch ein kleiner. Um ein Stück Acker greifen die Leute zu Steinen und Waffen. Ihre Nachmittage verschenken sie an jeden, der fragt.",
+    "person": {
+      "name": "Seneca",
+      "leben": "ca. 4 v. Chr. – 65 n. Chr."
+    },
+    "personen": null,
+    "epoche": "antike",
+    "tiefer": [
+      "Seneca führt einen Hundertjährigen vor und lässt ihn nachrechnen. Zieh ab, was dir die Gläubiger genommen haben, was die Geliebte, der Patron, die Klienten. Zieh den Ehestreit ab, das pflichtschuldige Herumrennen in der Stadt, die Krankheiten, an denen du selbst schuld warst, und die Zeit, die einfach herumlag. Zähl nach, wie viele Tage so verliefen, wie du es vorhattest. Am Ende steht da: Du stirbst zu früh, mit hundert.",
+      "Müßiggang meint er damit nicht einmal in erster Linie. Zu den Verschwendern zählt er ausdrücklich die Fleißigen, die sich mit überflüssiger Arbeit abmühen. Für sie hat er ein eigenes Wort: die Beschäftigten.",
+      "Pikant ist der Absender. Seneca war einer der reichsten und meistbeschäftigten Männer Roms. Ob er über andere schreibt oder über seinen eigenen Kalender, lässt er offen."
+    ],
+    "einwand": "Leicht gesagt für einen Mann mit Personal. Wer zwei Schichten arbeitet, verschwendet seine Zeit nicht, sie wird ihm abgekauft. Und manche vertrödelten Nachmittage waren die besten.",
+    "frage": "Welche Stunde der letzten Woche würdest du zurückkaufen?",
+    "quelle": {
+      "werk": "Von der Kürze des Lebens (De brevitate vitae)",
+      "stelle": "1–3"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://www.thelatinlibrary.com/sen/sen.brevita.shtml",
+    "schlagworte": [
+      "Zeit",
+      "Tod",
+      "Geld"
+    ],
+    "verwandt": [
+      "stoa-07",
+      "stoa-03"
+    ],
+    "wahl": null,
+    "aufloesung": null,
+    "bild": {
+      "art": "fundstueck",
+      "datei": "stoa-06.webp",
+      "vordergrund": "stoa-06-vorne.webp",
+      "bewegung": "tiefe",
+      "fokus": "50% 40%",
+      "alt": "Ein Totenschädel liegt auf einem Stapel Papier, daneben eine Schreibfeder und ein umgekipptes leeres Glas.",
+      "herkunft": "Pieter Claesz: Still Life with a Skull and a Writing Quill (1628), The Metropolitan Museum of Art, New York",
+      "link": "https://www.metmuseum.org/art/collection/search/435904",
+      "lizenz": "gemeinfrei (CC0)"
+    }
+  },
+  {
+    "id": "stoa-07",
+    "typ": "gedanke",
+    "pfad": "stoa",
+    "titel": "Drei Tage Armut auf Probe",
+    "text": "Dezember in Rom, die Stadt feiert Saturnalien, alle übertreiben. Seneca empfiehlt seinem Freund Lucilius das Gegenprogramm: ein paar Tage das billigste Essen, grobe Kleidung, eine harte Pritsche, altes Brot. Dabei soll er sich fragen: Davor hatte ich Angst? Geübt wird, solange es gut geht, so wie Soldaten im Frieden Wälle aufschütten. Die Übung hat einen kleinen Schönheitsfehler. Ihr Erfinder war einer der reichsten Männer Roms.",
+    "person": {
+      "name": "Seneca",
+      "leben": "ca. 4 v. Chr. – 65 n. Chr."
+    },
+    "personen": null,
+    "epoche": "antike",
+    "tiefer": [
+      "Seneca kennt den Einwand und kommt ihm zuvor. Er meint ausdrücklich nicht die Armenstübchen, die sich reiche Römer aus Langeweile einrichteten. Die Pritsche soll echt sein, das Brot hart und schmutzig, und zwar drei, vier Tage lang, manchmal länger. Sonst ist es ein Spiel.",
+      "Dann nimmt er der Sache den Glanz: Bild dir nichts darauf ein. Du tust nur, was viele Tausend Sklaven und Arme jeden Tag tun. Der einzige Unterschied ist, dass dich niemand zwingt. Den Applaus für die eigene Bescheidenheit streicht er also gleich mit.",
+      "Als Zeugen ruft er ausgerechnet Epikur auf, den Philosophen der Lust. Auch der legte magere Tage ein, um nachzumessen, wie viel ihm zum vollen Glück eigentlich fehlt. Und ob das, was fehlt, die Mühe wert ist, die es kostet."
+    ],
+    "einwand": "Armut mit Rückfahrkarte ist keine Armut. Wer weiß, dass am Freitag wieder Fisch aufgetragen wird, übt Verzicht. Die Angst, die echte Armut macht, lernt er dabei nicht kennen.",
+    "frage": "Worauf könntest du drei Tage verzichten, und was macht dich daran nervös?",
+    "quelle": {
+      "werk": "Briefe an Lucilius",
+      "stelle": "18, 5–9"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_18",
+    "schlagworte": [
+      "Geld",
+      "Verzicht",
+      "Angst"
+    ],
+    "verwandt": [
+      "stoa-06",
+      "stoa-08"
+    ],
+    "wahl": null,
+    "aufloesung": null,
+    "bild": {
+      "art": "gemaelde",
+      "datei": null,
+      "vordergrund": null,
+      "bewegung": null,
+      "alt": "Zwischen mächtigen Säulen sitzt ein Mann mit einem Laib Brot auf dem Boden. Die große Truhe neben ihm ist zu.",
+      "herkunft": "Platzhalter: eigene Zeichnung, Gemälde folgt",
+      "lizenz": "eigen"
+    }
+  },
+  {
+    "id": "stoa-08",
+    "typ": "gedanke",
+    "pfad": "stoa",
+    "titel": "Du leidest auf Vorrat",
+    "text": "Der Termin ist am Donnerstag. Dein Magen ist schon seit Montag dort. Seneca kannte das vor fast 2000 Jahren: Wir leiden öfter an der Vorstellung als an der Sache selbst. Manches quält uns stärker als nötig, manches früher als nötig, manches völlig ohne Grund. Sein Rat ist kein „Wird schon“. Er stellt eine Prüffrage: Ist das Übel gerade da, oder erwartest du es nur?",
+    "person": {
+      "name": "Seneca",
+      "leben": "ca. 4 v. Chr. – 65 n. Chr."
+    },
+    "personen": null,
+    "epoche": "antike",
+    "tiefer": [
+      "Der Brief beginnt fast entschuldigend. Er wolle jetzt nicht im strengen stoischen Ton reden, schreibt Seneca, sondern milder. Eigentlich gelten seiner Schule all die Dinge, bei denen wir stöhnen, als Kleinigkeiten. Für den Hausgebrauch genügt ihm weniger: Sei nicht unglücklich, bevor es so weit ist.",
+      "Bemerkenswert ehrlich ist, was er nicht verspricht. Es wird wohl schon etwas Schlimmes kommen, räumt er ein. Aber wie oft kam das Unerwartete, und wie oft kam das Erwartete nie? Was hast du also davon, deinem Leid entgegenzulaufen? Antwort: nichts, du leidest früh genug.",
+      "Und was gewinnst du, wenn du wartest? Zeit. In der kann alles Mögliche dazwischenkommen. Manchem hat ausgerechnet ein Brand den Fluchtweg geöffnet, und mancher hat seinen Henker überlebt. Selbst das Unglück, schreibt Seneca, ist unzuverlässig."
+    ],
+    "einwand": "Wer sich nie vorab sorgt, hat auch keinen Notfallplan. Seneca selbst rät an anderer Stelle, Unglück in Gedanken durchzuspielen. Wo endet Vorbereitung, wo beginnt Vorrats-Leiden?",
+    "frage": "Welche Sorge von heute hat noch gar kein Datum?",
+    "quelle": {
+      "werk": "Briefe an Lucilius",
+      "stelle": "13, 4–11"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_13",
+    "schlagworte": [
+      "Angst",
+      "Zukunft",
+      "Sorge"
+    ],
+    "verwandt": [
+      "stoa-02",
+      "stoa-07"
+    ],
+    "wahl": null,
+    "aufloesung": null,
+    "bild": {
+      "art": "gemaelde",
+      "datei": null,
+      "vordergrund": null,
+      "bewegung": null,
+      "alt": "Ein Mann löffelt bei Kerzenlicht ruhig seine Suppe. Sein riesiger Schatten an der Wand duckt sich schon vor etwas, das nicht da ist.",
+      "herkunft": "Platzhalter: eigene Zeichnung, Gemälde folgt",
+      "lizenz": "eigen"
+    }
+  }
+]

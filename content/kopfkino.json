@@ -1,0 +1,483 @@
+[
+  {
+    "id": "kopf-01",
+    "typ": "experiment",
+    "pfad": "kopfkino",
+    "titel": "Welches Schiff ist das echte?",
+    "text": "Die Athener bewahren das Schiff des Theseus auf, Generation um Generation. Morsche Planken kommen raus, neue rein. Schon in der Antike streiten die Philosophen, ob es noch dasselbe Schiff ist. Dann macht Thomas Hobbes die Sache richtig gemein: Jemand hat heimlich jede alte Planke aufgehoben und baut daraus wieder ein Schiff. Jetzt liegen zwei im Hafen. Mit welchem ist Theseus gefahren?",
+    "person": {
+      "name": "Plutarch",
+      "leben": "ca. 45–125 n. Chr."
+    },
+    "personen": null,
+    "epoche": "antike",
+    "tiefer": [
+      "Bei Plutarch ist die Geschichte ein Nebensatz in der Lebensbeschreibung des Theseus. Dreißig Ruder hatte das Schiff, und gehalten hat es angeblich bis in die Zeit des Demetrios von Phaleron, um 300 v. Chr. Den Philosophen diente es als Schulbeispiel für alles, was wächst. Die eine Hälfte sagte: dasselbe. Die andere sagte: nicht dasselbe.",
+      "Dass es um Wachsendes ging, ist der entscheidende Hinweis. Kein Mensch verliert wegen eines Schiffs den Schlaf. Aber auch du tauschst Planken. Haut, Blut und sogar Knochen erneuern sich, die Meinungen von früher sind dir teils peinlich, und trotzdem unterschreibst du mit demselben Namen.",
+      "Hobbes' zweites Schiff macht es schlimmer. Solange es nur eines gibt, sagen wir großzügig „dasselbe“. Erst der Doppelgänger zwingt uns zu verraten, woran wir das eigentlich festmachen: am Material, an der Form oder an der lückenlosen Geschichte."
+    ],
+    "einwand": "Vielleicht ist das alles Wortklauberei. Wir wissen genau, welche Planke wann wohin kam. Es fehlt keine Tatsache, nur eine Abmachung, was „dasselbe“ heißen soll. Bei Schiffen beruhigt das. Bei Personen etwas weniger.",
+    "frage": "Was an dir dürfte man auf keinen Fall austauschen?",
+    "quelle": {
+      "werk": "Leben des Theseus (Schiff), Hobbes: De corpore (zweites Schiff)",
+      "stelle": "Theseus, Kap. 23"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://classics.mit.edu/Plutarch/theseus.html",
+    "schlagworte": [
+      "Identität",
+      "Veränderung",
+      "Zeit"
+    ],
+    "verwandt": [
+      "kopf-08",
+      "zitat-06"
+    ],
+    "wahl": [
+      {
+        "antwort": "Mit dem reparierten.",
+        "haken": "Dann ist ein Schiff etwas, das seine Geschichte weiterträgt, egal woraus es gerade besteht. Versuch das einmal mit einem Oldtimer, an dem kein Teil mehr original ist."
+      },
+      {
+        "antwort": "Mit dem aus den alten Planken.",
+        "haken": "Dann war das Schiff im Hafen irgendwann nicht mehr das echte. Ab welcher Planke? Und hat es an dem Tag jemand gemerkt?"
+      },
+      {
+        "antwort": "Mit beiden.",
+        "haken": "Großzügig. Nur liegen da zwei Schiffe nebeneinander, und Theseus hatte eines."
+      }
+    ],
+    "aufloesung": null,
+    "bild": {
+      "art": "zeichnung",
+      "datei": null,
+      "vordergrund": null,
+      "bewegung": "vorfuehren",
+      "alt": "Planke für Planke wandert vom oberen Schiff nach unten. Oben kommen helle neue hinein, unten entsteht aus den alten ein zweites, dunkles Schiff.",
+      "herkunft": "eigene Zeichnung",
+      "lizenz": "eigen"
+    }
+  },
+  {
+    "id": "kopf-02",
+    "typ": "experiment",
+    "pfad": "kopfkino",
+    "titel": "Der Ring, der alles erlaubt",
+    "text": "Ein Hirte findet einen Ring. Dreht er ihn, wird er unsichtbar. Kurz darauf hat er die Königin verführt, den König getötet und sitzt auf dem Thron. Die Behauptung dahinter: Anständig sind wir nur, weil uns jemand sehen könnte. Heute Abend liegt der Ring auf deinem Küchentisch. Was passiert in der ersten Woche?",
+    "person": {
+      "name": "Platon",
+      "leben": "ca. 428–348 v. Chr."
+    },
+    "personen": null,
+    "epoche": "antike",
+    "tiefer": [
+      "Erzählt wird die Geschichte von Glaukon, Platons Bruder, und zwar als Provokation. Er glaubt sie selbst nicht ganz, will aber, dass Sokrates sich anstrengt. Deshalb legt er nach: Gebt einen zweiten Ring einem gerechten Menschen. Nach kurzer Zeit wäre er vom ungerechten nicht zu unterscheiden.",
+      "Dann kommt die eigentliche Bosheit. Wer den Ring hätte und nie etwas Unrechtes täte, den würden alle öffentlich loben und heimlich für einen Trottel halten. Gelobt wird Anstand demnach nur aus Angst, selbst einmal das Opfer zu sein.",
+      "Sokrates braucht für seine Antwort den ganzen Rest des Buches, und das ist lang. Nebenbei entwirft er einen Staat, eine Seelenlehre und ein Schulsystem. Man kann das als gründlich bezeichnen. Oder als Hinweis darauf, wie gut die Frage war."
+    ],
+    "einwand": "Platon lässt Sokrates widersprechen: Wer Unrecht tut, ruiniert seine eigene Seele, gesehen oder nicht. Ein schöner Gedanke. Nur schlafen manche Leute mit ruinierter Seele ganz hervorragend.",
+    "frage": "Was tust du nur deshalb nicht, weil es jemand erfahren könnte?",
+    "quelle": {
+      "werk": "Der Staat",
+      "stelle": "II, 359d–360d"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://classics.mit.edu/Plato/republic.3.ii.html",
+    "schlagworte": [
+      "Moral",
+      "Macht",
+      "Heimlichkeit"
+    ],
+    "verwandt": [
+      "zitat-01",
+      "kopf-03"
+    ],
+    "wahl": [
+      {
+        "antwort": "Nichts. Ich bleibe, wie ich bin.",
+        "haken": "Dann müsstest du ihn gefahrlos behalten können. Warum fühlt sich Wegwerfen trotzdem klüger an?"
+      },
+      {
+        "antwort": "Kleinigkeiten. Nichts Schlimmes.",
+        "haken": "Genau so stellt sich jeder die erste Woche vor. Wer legt fest, was klein ist, wenn es niemand merkt?"
+      },
+      {
+        "antwort": "Ich werfe ihn weg.",
+        "haken": "Bemerkenswert. Du traust dir selbst weniger als deinen Nachbarn."
+      }
+    ],
+    "aufloesung": null,
+    "bild": {
+      "art": "zeichnung",
+      "datei": null,
+      "vordergrund": null,
+      "bewegung": "vorfuehren",
+      "alt": "Ein Mann dreht einen Ring am Finger und verschwindet. Fußspuren laufen zum Thron, dann schwebt dem König die Krone vom Kopf.",
+      "herkunft": "eigene Zeichnung",
+      "lizenz": "eigen"
+    }
+  },
+  {
+    "id": "kopf-03",
+    "typ": "experiment",
+    "pfad": "kopfkino",
+    "titel": "Fünf Menschen und ein Hebel",
+    "text": "Eine Straßenbahn rast ohne Bremsen auf fünf Gleisarbeiter zu. Du stehst an der Weiche. Legst du den Hebel um, fährt sie auf ein Nebengleis. Dort arbeitet nur einer. Rufen hilft nicht, und die Bahn verhandelt nicht. Fünf sterben, wenn du nichts tust. Einer stirbt, wenn du etwas tust. Er hätte sonst einen ganz normalen Dienstag gehabt.",
+    "person": {
+      "name": "Philippa Foot",
+      "leben": "1920–2010"
+    },
+    "personen": [
+      {
+        "name": "Philippa Foot",
+        "leben": "1920–2010"
+      },
+      {
+        "name": "Judith Jarvis Thomson",
+        "leben": "1929–2020"
+      }
+    ],
+    "epoche": "gegenwart",
+    "tiefer": [
+      "Philippa Foot erfand die Bahn 1967 für einen Aufsatz über Abtreibung, als kleines Beispiel zwischen anderen. Bei ihr sitzt man noch selbst am Steuer. Daneben stellt sie einen Richter, der einen Unschuldigen verurteilen könnte, damit ein Mob nicht fünf Geiseln tötet. Beide Male einer gegen fünf. Beim Fahrer nicken wir, beim Richter wird uns schlecht. Warum?",
+      "Foots Vorschlag: Niemandem zu schaden wiegt schwerer als zu helfen. Der Fahrer schadet so oder so, also möglichst wenig. Der Richter würde töten, um zu helfen.",
+      "Judith Jarvis Thomson stellte uns später an die Weiche und auf die Brücke und gab dem Ganzen den Namen Trolley-Problem. Seitdem wächst auf dem Nebengleis eine eigene Forschungsrichtung. Eine Lösung, die alle überzeugt, ist dort noch nicht vorbeigekommen."
+    ],
+    "einwand": "Im Rätsel weißt du alles: wie viele, wie sicher, keine Alternative. Im Leben weißt du das nie. Vielleicht übt die Aufgabe genau das Falsche, nämlich Menschen als Zahlen auf Gleisen zu sehen.",
+    "frage": "Wo ist dein Nichtstun gerade eine Entscheidung?",
+    "quelle": {
+      "werk": "Foot: The Problem of Abortion and the Doctrine of the Double Effect (1967)",
+      "stelle": "Beispiel des Straßenbahnfahrers"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://plato.stanford.edu/entries/doing-allowing/",
+    "schlagworte": [
+      "Moral",
+      "Entscheidung",
+      "Schuld"
+    ],
+    "verwandt": [
+      "kopf-02",
+      "kopf-05"
+    ],
+    "wahl": [
+      {
+        "antwort": "Ich lege den Hebel um.",
+        "haken": "Das sagen die meisten. Nächster Fall: kein Hebel, nur eine Brücke, und neben dir ein sehr schwerer Mann. Sein Körper würde die Bahn stoppen. Wieder einer gegen fünf. Schubst du?"
+      },
+      {
+        "antwort": "Ich fasse nichts an.",
+        "haken": "Dann sterben fünf, und deine Hände sind sauber. Wie nah darfst du am Hebel stehen, damit Nichtstun noch Nichtstun ist?"
+      },
+      {
+        "antwort": "Ich weigere mich zu wählen.",
+        "haken": "Verständlich. Die Bahn wertet das als Nein."
+      }
+    ],
+    "aufloesung": null,
+    "bild": {
+      "art": "zeichnung",
+      "datei": null,
+      "vordergrund": null,
+      "bewegung": "vorfuehren",
+      "alt": "Eine Straßenbahn rollt auf eine Weiche zu. Oben stehen fünf Menschen auf dem Gleis, unten einer. Eine Frau am Hebel zögert, der Hebel bleibt in der Mitte stehen.",
+      "herkunft": "eigene Zeichnung",
+      "lizenz": "eigen"
+    }
+  },
+  {
+    "id": "kopf-04",
+    "typ": "experiment",
+    "pfad": "kopfkino",
+    "titel": "Glück auf Knopfdruck, für immer",
+    "text": "Ein Labor bietet dir eine Maschine an. Du schwimmst in einem Tank, Elektroden am Kopf, und erlebst dein Wunschleben: den großen Roman, den du schreibst, die besten Freunde, den Applaus. Von drinnen merkst du nicht, dass nichts davon stimmt. Um deine Leute musst du dich nicht sorgen, die können auch in Tanks. Steigst du ein?",
+    "person": {
+      "name": "Robert Nozick",
+      "leben": "1938–2002"
+    },
+    "personen": null,
+    "epoche": "gegenwart",
+    "tiefer": [
+      "Nozick zielt auf eine alte Idee: Am Ende zählt im Leben nur, wie es sich anfühlt. Wäre das so, müsste jeder in den Tank springen. Die meisten zögern. Also ist uns noch etwas anderes wichtig, folgert er.",
+      "Er nennt drei Kandidaten. Wir wollen Dinge wirklich tun und nicht bloß das Gefühl davon haben. Wir wollen jemand Bestimmtes sein, und wer im Tank treibt, ist ein unbestimmter Klumpen. Und wir wollen, dass es außerhalb unseres Kopfes einen Unterschied macht, ob es uns gibt.",
+      "Der Text ist von 1974 und nur ein paar Seiten lang. Damals klang der Tank nach Science-Fiction. Inzwischen gibt es Leute, die mit Brille auf der Nase im Wohnzimmer stehen und nach Dingen greifen, die nicht da sind. Der Applaus fehlt noch."
+    ],
+    "einwand": "Dreh das Angebot um: Jemand weckt dich und sagt, dein ganzes bisheriges Leben sei der Tank gewesen. Willst du raus? Plötzlich zögern viele wieder. Vielleicht hängen wir weniger an der Wirklichkeit als am Gewohnten.",
+    "frage": "Welche schöne Erinnerung wäre wertlos, wenn sie nicht echt wäre?",
+    "quelle": {
+      "werk": "Anarchie, Staat, Utopia (1974)",
+      "stelle": "S. 43–44 der Originalausgabe"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://plato.stanford.edu/entries/hedonism/",
+    "schlagworte": [
+      "Glück",
+      "Wirklichkeit",
+      "Täuschung"
+    ],
+    "verwandt": [
+      "kopf-07",
+      "kopf-06"
+    ],
+    "wahl": [
+      {
+        "antwort": "Ja, sofort.",
+        "haken": "Dann zählt für dich, wie sich ein Leben anfühlt. Wäre es dir auch recht, wenn deine Freunde dich nur spielen und du es nie erfährst?"
+      },
+      {
+        "antwort": "Nein.",
+        "haken": "Also willst du mehr als schöne Erlebnisse. Was genau? Und falls du jetzt schon im Tank liegst: Möchtest du geweckt werden?"
+      },
+      {
+        "antwort": "Nur am Wochenende.",
+        "haken": "Der vernünftige Kompromiss. So waren einige Geräte in deiner Wohnung auch einmal gemeint."
+      }
+    ],
+    "aufloesung": null,
+    "bild": {
+      "art": "zeichnung",
+      "datei": null,
+      "vordergrund": null,
+      "bewegung": "vorfuehren",
+      "alt": "Ein Mensch treibt mit Schläuchen am Kopf in einem riesigen Glaskrug. In einer Traumwolke steht er mit Lorbeerkranz auf dem Podest und wird beklatscht.",
+      "herkunft": "eigene Zeichnung",
+      "lizenz": "eigen"
+    }
+  },
+  {
+    "id": "kopf-05",
+    "typ": "experiment",
+    "pfad": "kopfkino",
+    "titel": "Du entwirfst die Welt, blind",
+    "text": "Du darfst die Regeln der Gesellschaft festlegen: Löhne, Schulen, Steuern, Krankenhäuser, alles. Eine Kleinigkeit fehlt. Du weißt nicht, wer du darin sein wirst. Vielleicht Chefärztin, vielleicht ihr Patient, vielleicht begabt, vielleicht das achte Kind einer Familie ohne Geld. John Rawls nennt das den Schleier des Nichtwissens. Welche Welt baust du?",
+    "person": {
+      "name": "John Rawls",
+      "leben": "1921–2002"
+    },
+    "personen": null,
+    "epoche": "gegenwart",
+    "tiefer": [
+      "Das Prinzip kennt jeder, der Geschwister hat: Wer den Kuchen schneidet, bekommt das letzte Stück. Selten wird so genau geschnitten. Rawls macht daraus eine Theorie der Gerechtigkeit. Fair sind die Regeln, auf die wir uns einigen würden, wenn niemand sie auf sich zuschneiden kann.",
+      "Ganz ahnungslos sind die Leute hinter dem Schleier dabei nicht. Von Wirtschaft, Psychologie und Politik wissen sie eine Menge. Verborgen bleibt nur das Persönliche: Herkunft, Talente, Vermögen, Überzeugungen. Also genau das, womit wir sonst erklären, warum uns etwas zusteht. Rawls hält davon wenig. Für seine Begabung kann niemand etwas, für sein Elternhaus auch nicht.",
+      "Rawls glaubt, dass sie zuerst gleiche Grundfreiheiten sichern. Ungleichheit lassen sie danach nur zu, wenn auch die Schwächsten davon etwas haben. Ob sie wirklich so vorsichtig wären, wird seit 1971 bestritten."
+    ],
+    "einwand": "Robert Nozick fragt zurück, woher all die Dinge kommen, die da verteilt werden. Der Schleier behandelt sie wie vom Himmel gefallen. Dabei hat sie jemand gemacht, getauscht oder geschenkt bekommen und hält sie mit guten Gründen für seine.",
+    "frage": "Welche Regel findest du nur gut, weil du weißt, wer du bist?",
+    "quelle": {
+      "werk": "Eine Theorie der Gerechtigkeit (1971)",
+      "stelle": "S. 12 der Originalausgabe"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://plato.stanford.edu/entries/original-position/",
+    "schlagworte": [
+      "Gerechtigkeit",
+      "Politik",
+      "Zufall"
+    ],
+    "verwandt": [
+      "kopf-03",
+      "kopf-02"
+    ],
+    "wahl": [
+      {
+        "antwort": "Eine, in der alle gleich viel haben.",
+        "haken": "Fair. Und wenn eine etwas ungleichere Welt auch dem Ärmsten mehr brächte? Rawls würde die nehmen."
+      },
+      {
+        "antwort": "Eine, in der es dem Ärmsten gut geht.",
+        "haken": "Das ist ungefähr Rawls' eigene Antwort. Kritiker fragen: Warum so ängstlich? Vielleicht verschenkst du viel Glück für viele, um ein kleines Risiko zu vermeiden."
+      },
+      {
+        "antwort": "Eine mit hohen Gewinnen. Ich pokere.",
+        "haken": "Mutig. Du setzt allerdings auch das Leben der anderen, und die sitzen mit verdeckten Karten am selben Tisch."
+      }
+    ],
+    "aufloesung": null,
+    "bild": {
+      "art": "zeichnung",
+      "datei": null,
+      "vordergrund": null,
+      "bewegung": "vorfuehren",
+      "alt": "Ein König, eine Frau, ein Soldat, ein alter Mann und ein Kind verschwinden hinter einem Vorhang und tauschen die Plätze. Man sieht nur noch ihre Füße.",
+      "herkunft": "eigene Zeichnung",
+      "lizenz": "eigen"
+    }
+  },
+  {
+    "id": "kopf-06",
+    "typ": "experiment",
+    "pfad": "kopfkino",
+    "titel": "Das chinesische Zimmer",
+    "text": "Du sitzt allein in einem Zimmer. Unter der Tür kommen Zettel mit chinesischen Zeichen durch. Du kannst kein Wort Chinesisch, hast aber ein dickes Regelbuch: Kommt dieses Zeichen, schieb jenes zurück. Draußen schwärmt man von deinen geistreichen Antworten. Drinnen hast du keine Ahnung, worum es geht. John Searle fragte 1980: Was genau macht ein Computer eigentlich anders?",
+    "person": {
+      "name": "John Searle",
+      "leben": "1932–2025"
+    },
+    "personen": null,
+    "epoche": "gegenwart",
+    "tiefer": [
+      "Searle trennt zwei Dinge, die von außen gleich aussehen. Das Programm schiebt Zeichen nach Regeln herum. Verstehen heißt, dass die Zeichen etwas bedeuten. Aus noch so viel Herumschieben, sagt er, wird nie Bedeutung, so wie ein simulierter Regenguss niemanden nass macht.",
+      "Das Argument richtet sich gegen eine bestimmte Behauptung: dass ein passendes Programm schon ein Geist ist. Dass Maschinen nützlich sind, bestreitet er nicht. Dass irgendwann eine Maschine denken könnte, auch nicht. Unser Gehirn hält er selbst für eine, nur eben für eine aus dem richtigen Stoff.",
+      "Seit 1980 haben sich viele an dem Zimmer abgearbeitet, und es steht noch. Seit Computer flüssig plaudern, ist es sogar wieder gut besucht. Der Text, den du gerade liest, stammt übrigens von einem Sprachprogramm. Er wurde dir sozusagen unter der Tür durchgeschoben."
+    ],
+    "einwand": "Das Zimmer ist zu gemütlich gedacht. Ein Regelbuch, das jede Unterhaltung besteht, wäre unvorstellbar groß und müsste sich dauernd selbst umschreiben. Unsere Gewissheit, dass da drin nichts versteht, stammt aus einem Bild, das viel zu klein ist.",
+    "frage": "Woran merkst du, dass dich jemand versteht?",
+    "quelle": {
+      "werk": "Minds, Brains, and Programs (1980)",
+      "stelle": "Aufsatz"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://plato.stanford.edu/entries/chinese-room/",
+    "schlagworte": [
+      "Computer",
+      "Verstehen",
+      "Sprache"
+    ],
+    "verwandt": [
+      "kopf-07",
+      "kopf-04"
+    ],
+    "wahl": [
+      {
+        "antwort": "Nichts. Er versteht auch kein Wort.",
+        "haken": "Das ist Searles Schluss. Dann erklär noch, wie es deine Nervenzellen schaffen. Einzeln verstehen die auch kein Deutsch."
+      },
+      {
+        "antwort": "Das Zimmer als Ganzes versteht es.",
+        "haken": "Ein klassischer Gegenzug. Searles Antwort: Dann lerne ich das Regelbuch auswendig und gehe spazieren. Jetzt bin ich das ganze Zimmer und verstehe immer noch nichts."
+      },
+      {
+        "antwort": "Gute Antworten reichen mir.",
+        "haken": "Damit bist du bei Alan Turing. Und bei dem Freund, der seit Jahren an den richtigen Stellen nickt."
+      }
+    ],
+    "aufloesung": null,
+    "bild": {
+      "art": "zeichnung",
+      "datei": null,
+      "vordergrund": null,
+      "bewegung": "vorfuehren",
+      "alt": "In ein Zimmer wird ein Zettel mit einem chinesischen Zeichen gereicht. Drinnen schlägt jemand in einem Buch nach und schiebt einen anderen Zettel hinaus. Draußen Jubel, drinnen Achselzucken.",
+      "herkunft": "eigene Zeichnung",
+      "lizenz": "eigen"
+    }
+  },
+  {
+    "id": "kopf-07",
+    "typ": "experiment",
+    "pfad": "kopfkino",
+    "titel": "Mary sieht zum ersten Mal Rot",
+    "text": "Mary ist die beste Farbforscherin der Welt. Sie weiß, welche Wellen das Auge treffen, was Nerven und Gehirn daraus machen, einfach alles. Nur sitzt sie dabei in einem schwarz-weißen Zimmer vor einem schwarz-weißen Bildschirm. Eines Tages geht die Tür auf, und da liegt eine reife Tomate. Frank Jackson fragte 1982: Lernt sie jetzt etwas Neues?",
+    "person": {
+      "name": "Frank Jackson",
+      "leben": "geb. 1943"
+    },
+    "personen": null,
+    "epoche": "gegenwart",
+    "tiefer": [
+      "Jackson wollte damit eine ganze Weltanschauung kippen. Wenn sich alles, was es gibt, physikalisch beschreiben lässt, dann müsste Mary mit der vollständigen Beschreibung auch wirklich alles haben. Sieht sie Rot und denkt „Ach so ist das“, dann war die Beschreibung nicht vollständig. Das Rot-Erleben wäre etwas, das in keine Formel passt.",
+      "Es wurde eines der meistdiskutierten Argumente der neueren Philosophie. Rettungsversuche gibt es stapelweise, manche fein, manche verzweifelt. Die einen sagen, Mary kenne nun eine alte Tatsache von einer neuen Seite. Die anderen schicken sie zurück ins Zimmer.",
+      "Die schönste Wendung kommt vom Erfinder selbst. Jackson hat seine Meinung geändert. Seit den Neunzigerjahren hält er seinen eigenen Schluss für falsch und sucht den Fehler, den er eingebaut hat. Mary ist also noch im Zimmer, nur der Mann, der sie eingesperrt hat, ist gegangen."
+    ],
+    "einwand": "Vielleicht unterschätzen wir nur, was „alles wissen“ bedeutet. Daniel Dennett meint: Die echte Mary würde gar nicht staunen. Legte man ihr zum Scherz eine blaue Banane hin, würde sie den Schwindel sofort bemerken.",
+    "frage": "Was weißt du, das du niemandem erklären könntest?",
+    "quelle": {
+      "werk": "Epiphenomenal Qualia (1982)",
+      "stelle": "Aufsatz"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://plato.stanford.edu/entries/qualia-knowledge/",
+    "schlagworte": [
+      "Bewusstsein",
+      "Farbe",
+      "Wissen"
+    ],
+    "verwandt": [
+      "kopf-06",
+      "kopf-04"
+    ],
+    "wahl": [
+      {
+        "antwort": "Ja, natürlich.",
+        "haken": "Dann hat in „einfach alles“ etwas gefehlt. Was für eine Tatsache soll das sein, die in keinem Lehrbuch stehen kann?"
+      },
+      {
+        "antwort": "Nein, sie wusste ja alles.",
+        "haken": "Dann müsste sie vorher schon gewusst haben, wie Rot aussieht. Versuch einmal, es ihr aufzuschreiben."
+      },
+      {
+        "antwort": "Sie weiß nichts Neues, sie kann etwas Neues.",
+        "haken": "Eine beliebte Rettung: so wie Radfahren, das lernt man auch nicht aus dem Buch. Aber staunt sie vor der Tomate wirklich nur über eine neue Fertigkeit?"
+      }
+    ],
+    "aufloesung": null,
+    "bild": {
+      "art": "zeichnung",
+      "datei": null,
+      "vordergrund": null,
+      "bewegung": "vorfuehren",
+      "alt": "Eine Frau sitzt in einem farblosen Zimmer am Bildschirm. Die Tür geht auf, sie tritt an die Schwelle, und die Tomate davor wird rot.",
+      "herkunft": "eigene Zeichnung",
+      "lizenz": "eigen"
+    }
+  },
+  {
+    "id": "kopf-08",
+    "typ": "experiment",
+    "pfad": "kopfkino",
+    "titel": "Einmal Mars, bitte",
+    "text": "Der Teleporter scannt dich Atom für Atom, löst dich auf der Erde auf und funkt den Bauplan zum Mars. Dort setzt eine zweite Maschine dich aus neuem Material wieder zusammen. Wer aussteigt, hat deine Narben, deine Erinnerungen und deine Meinung über dieses Gerät. Er schwört, du zu sein. Die Reise ist billig, schmerzlos und dauert wenige Minuten. Steigst du ein?",
+    "person": {
+      "name": "Derek Parfit",
+      "leben": "1942–2017"
+    },
+    "personen": null,
+    "epoche": "gegenwart",
+    "tiefer": [
+      "Parfit nimmt die Geschichte ernst und zieht einen Schluss, auf den sonst kaum jemand kommt. Die Frage „Bin das noch ich?“ habe womöglich gar keine Antwort. Wir könnten alles wissen, jedes Atom, jede Erinnerung, und es bliebe trotzdem nichts zu entdecken.",
+      "Schlimm findet er das nicht. Wichtig ist ihm, dass jemand da ist, der meine Erinnerungen, Vorhaben und Zuneigungen fortsetzt. Ob dieser Jemand streng genommen ich bin, sei zweitrangig.",
+      "Er hat beschrieben, wie befreiend das auf ihn wirkte. Vorher kam ihm sein Leben vor wie ein Glastunnel, durch den er immer schneller auf das Dunkel zulief. Danach verschwanden die Wände. Die anderen Menschen waren näher, und der eigene Tod war weniger wichtig. Für einen Gedanken über ein kaputtes Science-Fiction-Gerät ist das eine beachtliche Wirkung."
+    ],
+    "einwand": "Fragt man den Reisenden in der Sekunde vor dem Knopfdruck, hilft ihm die Theorie wenig. Dass auf dem Mars jemand meine Pläne fortsetzt, ist schön für den auf dem Mars.",
+    "frage": "Was müsste übrig bleiben, damit es noch du bist?",
+    "quelle": {
+      "werk": "Reasons and Persons (1984)",
+      "stelle": "Teil III"
+    },
+    "pruefstatus": "geprueft",
+    "pruefquelle": "https://en.wikipedia.org/wiki/Reasons_and_Persons",
+    "schlagworte": [
+      "Identität",
+      "Tod",
+      "Technik"
+    ],
+    "verwandt": [
+      "kopf-01",
+      "kopf-07"
+    ],
+    "wahl": [
+      {
+        "antwort": "Klar, ich komme ja an.",
+        "haken": "Neues Modell: Du wirst nur noch kopiert, nicht mehr aufgelöst. Du stehst also noch auf der Erde, und vom Mars winkt jemand. Wer von beiden bist du?"
+      },
+      {
+        "antwort": "Nie. Das wäre mein Ende.",
+        "haken": "Dann hängt an deinen Atomen, wer du bist. Die tauscht dein Körper allerdings auch laufend aus, nur unauffälliger."
+      },
+      {
+        "antwort": "Nur, wenn meine Seele mitkommt.",
+        "haken": "Dann bräuchte das Gerät eine Anzeige dafür. Der Ankommende wird jedenfalls behaupten, sie sei dabei."
+      }
+    ],
+    "aufloesung": null,
+    "bild": {
+      "art": "zeichnung",
+      "datei": null,
+      "vordergrund": null,
+      "bewegung": "vorfuehren",
+      "alt": "Ein Mann löst sich in einer Kabine in Punkte auf und setzt sich in einer zweiten wieder zusammen. Dann taucht der erste auch wieder auf, und beide winken.",
+      "herkunft": "eigene Zeichnung",
+      "lizenz": "eigen"
+    }
+  }
+]
