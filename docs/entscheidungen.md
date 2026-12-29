@@ -1,7 +1,7 @@
 # Entscheidungen und offene Punkte
 
 ## Phase 1 (29.12.2026)
-Entwurf: `entwurf/index.html` (Richtung A Farbbogen, Richtung B Karteikasten). Wartet auf die Wahl.
+Entwurf: `entwurf/index.html` (Richtung A Farbbogen, Richtung B Karteikasten). Am 29.12.2026 wurde **Richtung A** gewählt.
 
 ### Widersprüche im Auftrag, mit Vorschlag
 1. **Wiederholung läuft über.** Jede gemerkte Karte kommt fünfmal zurück, die Tagesausgabe hat 1 bis 2 Plätze. Wer täglich eine Karte merkt, hat nach zwei Monaten rund fünf fällige pro Tag. Vorschlag: höchstens 2 in „Heute“, der Rest wartet sichtbar unter „Stapel“, die älteste zuerst.
@@ -14,3 +14,22 @@ Entwurf: `entwurf/index.html` (Richtung A Farbbogen, Richtung B Karteikasten). W
 
 ### Bilder
 Higgsfield ist angeschlossen, Guthaben 0. Geschätzt 0,75 Credits je Bild (3 Proben 2,25, 48 Gemälde 36). Nichts erzeugt.
+
+## Phase 2 (29.12.2026)
+Mit der Wahl von A gelten die Vorschläge 1 bis 7 als angenommen.
+
+- **Leiste** zeigt nur „Heute“ und „Gemerkt“. Pfade, Stapel, Suche und Einstellungen kommen in Phase 3.
+- **Tagesausgabe:** 5 Karten, höchstens zwei je Pfad, Rätsel und Gedanken gemischt. „Nachschlag“ holt weitere, bis alle 24 gelesen sind.
+- **Bildhöhe** richtet sich nach der Textlänge (31 bis 46 %), damit die Karte bei normaler Schriftgröße ohne Scrollen passt.
+- **Fundstücke:** acht Bilder aus dem Metropolitan Museum, alle dort als gemeinfrei ausgewiesen.
+- **Gemälde:** acht Aufträge in `bilder/auftraege.md`, noch keines erzeugt. Kosten geschätzt 0,75 Credits je Bild, zusammen 6.
+- **Quellen:** antike Texte, Machiavelli und Nietzsche im Wortlaut nachgeschlagen. Bei den neueren Gedankenexperimenten stammen die Belege aus Nachschlagewerken (Stanford Encyclopedia, Wikipedia), nicht aus den Büchern selbst.
+
+### Geprüft und nicht geprüft
+- Geprüft in Chrome (iPhone- und iPad-Größe, hell, dunkel, große Schrift) und in WebKit auf dem Mac, der Technik hinter Safari.
+- Nicht geprüft: echtes iPhone, Vorlesen und Teilen auf iOS, VoiceOver, Home-Bildschirm. Xcode mit iPhone-Simulator fehlt auf dem Mac.
+
+### Offen
+- Weg aufs iPhone (öffentlich über GitHub Pages oder privat).
+- Urteil zum Ton nach dem Probelesen.
+- Gemälde erzeugen, ja oder nein.
