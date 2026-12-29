@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { lade, sichere, pruefe, leer } from '../js/speicher.js';
 
 const lager = (start = {}) => { const m = new Map(Object.entries(start)); return { getItem: k => m.get(k) ?? null, setItem: (k, v) => m.set(k, String(v)), m }; };
-const mitNotiz = () => ({ ...leer(), notizen: { 'stoa-08': 'Donnerstag!' }, gemerkt: { 'stoa-08': '2027-01-01' } });
+const mitNotiz = () => ({ ...leer(), notizen: { 'stoa-08': 'Donnerstag!' }, gemerkt: { 'stoa-08': '2027-01-01' }, wiederholung: { 'stoa-08': { stufe: 0, faellig: '2027-01-02' } } });
 
 test('leeres Gerät startet leer und ohne Meldung', () => assert.deepEqual(lade(lager()), { daten: leer(), meldung: '' }));
 
@@ -39,4 +39,20 @@ test('Daten aus einer neueren Version werden nicht angefasst', () => assert.thro
 test('gesperrter Speicher führt zu einer Meldung statt zum Absturz', () => {
   const l = { getItem() { throw new Error('gesperrt'); }, setItem() { throw new Error('gesperrt'); } };
   assert.match(lade(l).meldung, /Speicher/); assert.equal(sichere(l, leer(), '2027-01-01'), false);
+});
+
+test('Stand aus Version 1: alles bleibt, Gemerktes bekommt einen Termin, Denktage werden gezählt', () => {
+  const d = pruefe({ version: 1, tag: { datum: '2027-01-03', ids: ['stoa-01'], stelle: 0, alte: 0 }, gemerkt: { 'stoa-08': '2027-01-01' }, notizen: { 'stoa-08': 'Notiz' }, antworten: {}, gelesen: { a: { erst: '2027-01-01', zuletzt: '2027-01-02' }, b: { erst: '2027-01-02', zuletzt: '2027-01-02' } } });
+  assert.equal(d.version, 2); assert.equal(d.notizen['stoa-08'], 'Notiz'); assert.deepEqual(d.wiederholung['stoa-08'], { stufe: 0, faellig: '2027-01-02' });
+  assert.deepEqual(d.denktage, { anzahl: 2, zuletzt: '2027-01-02' }); assert.deepEqual(d.tag.wieder, []); assert.equal(d.einstellungen.anzahl, 5);
+});
+
+test('unsinnige Einstellungen fallen auf den Standard zurück', () => {
+  const e = pruefe({ ...leer(), einstellungen: { farbe: 'lila', anzahl: 7, fotokarte: 'ja' } }).einstellungen;
+  assert.deepEqual(e, { farbe: 'auto', schrift: 'normal', anzahl: 7, fotokarte: true });
+});
+
+test('ein neuerer Stand wird gesperrt statt überschrieben', () => {
+  const l = lager({ 'denkzettel:daten': '{"version":99}' }), s = lade(l);
+  assert.ok(s.gesperrt); assert.equal(l.m.get('denkzettel:daten'), '{"version":99}');
 });

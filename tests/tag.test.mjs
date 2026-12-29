@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { stelleZusammen, istRaetsel, fruehereAntwort, datumText } from '../js/tag.js';
+import { stelleZusammen, istRaetsel, fruehereAntwort, datumText, fotoDesTages } from '../js/tag.js';
 
 const lies = n => JSON.parse(readFileSync(new URL(`../content/${n}`, import.meta.url)));
 const karten = lies('pfade.json').flatMap(p => lies(p.datei));
@@ -57,4 +57,18 @@ test('frühere Antwort wird mit Monat genannt', () => {
   assert.equal(fruehereAntwort(v, '2028-03-02', 1), 'Im Januar 2027 hast du anders entschieden.');
   assert.equal(fruehereAntwort([{ tag: '2026-12-30', wahl: 0 }], '2027-01-05', 1), 'Im Dezember hast du anders entschieden.');
   assert.equal(fruehereAntwort(v, '2027-01-04', 1), '');
+});
+
+test('feste Karten zählen mit, stehen nie doppelt und nicht neben ihrem eigenen Pfad', () => {
+  const fest = [nach['stoa-01'], nach['stoa-02'], { id: 'foto/x/1', typ: 'foto', pfad: 'foto' }];
+  for (let i = 0; i < 60; i++) for (const anzahl of [5, 7, 10]) {
+    const { ids } = stelleZusammen({ karten, schluessel: tag(i), anzahl, fest }), pfad = id => nach[id]?.pfad ?? 'foto';
+    assert.equal(ids.length, anzahl); assert.equal(new Set(ids).size, anzahl); for (const k of fest) assert.ok(ids.includes(k.id));
+    assert.ok(ids.some(id => nach[id] && istRaetsel(nach[id]))); ids.forEach((id, n) => n && assert.notEqual(pfad(id), pfad(ids[n - 1]), ids.join()));
+  }
+});
+
+test('Foto-Karte: 30 Tage lang keine Frage doppelt, jedes Foto kommt dran', () => {
+  const t = Array.from({ length: 30 }, (_, i) => fotoDesTages(['a', 'b', 'c'], 30, tag(i)));
+  assert.equal(new Set(t.map(x => x.frage)).size, 30); assert.equal(new Set(t.slice(0, 3).map(x => x.foto)).size, 3); assert.equal(fotoDesTages([], 30, tag(0)), null);
 });

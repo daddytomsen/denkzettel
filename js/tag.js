@@ -39,21 +39,23 @@ function reihe(karten, davor) {
 /**
  * Stellt eine Ausgabe zusammen: ein Experiment oder Paradox, der Rest gemischt, Ungelesenes zuerst.
  * gelesen: { [id]: { zuletzt: 'JJJJ-MM-TT' } }, ausser: IDs, die nicht vorkommen dürfen,
- * davor: Pfad der Karte, die direkt vor dieser Ausgabe steht.
- * Ergebnis: { ids, alte } – alte = Anzahl bereits gelesener Karten.
+ * davor: Pfad der Karte, die direkt vor dieser Ausgabe steht, fest: Karten, die auf jeden Fall dabei sind
+ * (fällige Wiederholungen, Foto-Karte) und in der Anzahl mitzählen.
+ * Ergebnis: { ids, alte } – alte = Anzahl bereits gelesener Karten, ohne die festen.
  */
-export function stelleZusammen({ karten, gelesen = {}, schluessel, anzahl = 5, ausser = [], davor = null }) {
-  const zufall = wuerfel(schluessel), weg = new Set(ausser);
+export function stelleZusammen({ karten, gelesen = {}, schluessel, anzahl = 5, ausser = [], davor = null, fest = [] }) {
+  const zufall = wuerfel(schluessel), weg = new Set([...ausser, ...fest.map(k => k.id)]);
   const pool = mische(karten.filter(k => !weg.has(k.id)), zufall);
   const alt = k => gelesen[k.id] ? 1 : 0;
   // Ungelesene vorn, danach die Karten, die am längsten zurückliegen.
   pool.sort((a, b) => alt(a) - alt(b) || (alt(a) ? gelesen[a.id].zuletzt.localeCompare(gelesen[b.id].zuletzt) : 0));
 
-  const n = Math.min(anzahl, pool.length), aus = [], jePfad = {};
+  const n = Math.min(anzahl, pool.length + fest.length), aus = [], jePfad = {};
   const nimm = k => { aus.push(k); jePfad[k.pfad] = (jePfad[k.pfad] || 0) + 1; };
+  fest.slice(0, n).forEach(nimm);
   const hoechstens = Math.ceil(n / 2);
   const raetsel = pool.find(istRaetsel);
-  if (raetsel && n) nimm(raetsel);
+  if (raetsel && aus.length < n) nimm(raetsel);
   while (aus.length < n) {
     const offen = pool.filter(k => !aus.includes(k)), ruhig = offen.filter(k => !istRaetsel(k));
     const passt = ruhig.filter(k => (jePfad[k.pfad] || 0) < hoechstens);
@@ -63,7 +65,14 @@ export function stelleZusammen({ karten, gelesen = {}, schluessel, anzahl = 5, a
       : offen.find(x => (jePfad[x.pfad] || 0) < hoechstens) ?? ruhig[0] ?? offen[0];
     nimm(k);
   }
-  return { ids: reihe(aus, davor).map(k => k.id), alte: aus.filter(alt).length };
+  return { ids: reihe(aus, davor).map(k => k.id), alte: aus.filter(k => !fest.includes(k) && alt(k)).length };
+}
+
+/** Foto-Karte des Tages: Fotos und Fragen laufen reihum, damit sich nichts schnell wiederholt. */
+export function fotoDesTages(fotos, fragen, heute) {
+  if (!fotos.length || !fragen) return null;
+  const tag = Math.round(Date.parse(heute) / 864e5), reihum = (liste, name) => mische(liste, wuerfel(name))[tag % liste.length];
+  return { foto: reihum([...fotos].sort(), 'foto'), frage: reihum(Array.from({ length: fragen }, (_, i) => i), 'frage') };
 }
 
 const MONATE = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
