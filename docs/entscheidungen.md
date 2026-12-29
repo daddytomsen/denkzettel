@@ -34,3 +34,17 @@ Mit der Wahl von A gelten die Vorschläge 1 bis 7 als angenommen.
 ### Offen
 - Urteil zum Ton nach dem Probelesen.
 - Gemälde erzeugen, ja oder nein.
+
+## Phase 3 (29.12.2026)
+- **Kein Ton:** „Wir brauchen keinen Ton“ ist als Verzicht aufs Vorlesen verstanden und umgesetzt.
+- **Wiederholung:** höchstens zwei fällige Karten in „Heute“ (bei drei Karten am Tag eine), der Rest wartet unter „Stapel“, die älteste zuerst. Sie zählen zur Tageszahl.
+- **Lesezeichen und Stapel sind getrennt:** Das Lesezeichen holt eine Karte als Frage zurück, ein Stapel sortiert nur.
+- **Foto-Karte:** jeden Tag eine, sobald Fotos da sind, ab dem Tag nach dem Hinzufügen. Fotos und Fragen laufen reihum. Abschaltbar.
+- **Einspielen einer Sicherung** ersetzt den Stand, löscht aber keine Fotos.
+- **Dasselbe Foto** wird nur einmal gespeichert (Kennung aus dem Bildinhalt).
+- **Neue Ausgabe** erst nach Tipp auf „Jetzt laden“. Prüfsummen verhindern, dass alte und neue Dateien gemischt werden.
+
+### Geprüft und nicht geprüft
+- WebKit auf dem Mac: ganzer Ablauf mit simuliertem Tageswechsel, 20 Fotos, Export, Zurücksetzen und Import (Stand danach identisch), hell, dunkel, große Schrift, iPhone- und iPad-Größe.
+- Chrome: Offline-Betrieb bei abgeschaltetem Server, halb fertige Veröffentlichung, Wechsel auf eine neue Ausgabe.
+- Nicht geprüft: echtes iPhone, echte iOS-Fotoauswahl mit iCloud- und HEIC-Bildern, Teilen-Menü beim Sichern, Offline in Safari selbst, VoiceOver.
