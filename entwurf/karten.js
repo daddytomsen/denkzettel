@@ -1,0 +1,27 @@
+// Zwei Probekarten. Aufbau wie im Auftrag, ergänzt um „frageKurz“ (Beschriftung des Rätsel-Knopfs).
+export const KARTEN = [
+{ id: 'paradox-02', typ: 'Paradox', pfad: 'paradox', pfadname: 'Knoten im Hirn', nr: 3, titel: 'Achill holt sie nie ein',
+  text: 'Achill, schnellster Mann der griechischen Sage, gibt einer Schildkröte hundert Meter Vorsprung. Als er dort ankommt, wo sie war, ist sie zehn Meter weiter. Er läuft die zehn, sie ist einen weiter. Er läuft den einen, sie ist zehn Zentimeter weiter. Immer muss er erst dorthin, wo sie eben noch war. Also holt er sie nie ein, sagt Zenon. Auf jeder Wiese der Welt überholt er sie trotzdem.',
+  person: 'Zenon von Elea', leben: 'ca. 490–430 v. Chr.', frageKurz: 'Wo steckt der Fehler?',
+  wahl: [
+    ['Irgendwann ist die Strecke zu klein zum Teilen.', 'Dann gäbe es eine kleinste Länge, und die Welt wäre gekörnt wie ein Foto. Wie lang wäre sie? Und wer verbietet dir, dir die Hälfte davon vorzustellen?'],
+    ['Unendlich viele Schritte brauchen nicht unendlich viel Zeit.', 'So rechnet es die Mathematik: Nach gut 111 Metern zieht er vorbei. Bleibt die Frage, wie jemand eine Liste abarbeitet, die keinen letzten Punkt hat.'],
+    ['Die Erzählung führt mich an der Nase herum.', 'Gut möglich. Dann zeig auf den Satz, der falsch ist. Jeder einzelne stimmt.']],
+  tiefer: ['Die Schildkröte ist womöglich eine Nachrückerin. Bei Aristoteles, unserer Hauptquelle, jagt Achill nur „den Langsamsten“. Das Tier steht erst in späteren Kommentaren. Allerdings gibt es eine Trinkschale aus dem 5. Jahrhundert v. Chr., auf der ein Held einer großen Schildkröte davonläuft. Vielleicht der älteste erhaltene Witz über Philosophie.',
+    'Zenon wollte keinen Läufer beleidigen. Er stand seinem Lehrer Parmenides bei, und der hatte behauptet: In Wahrheit bewegt sich nichts. Wer das lächerlich findet, sagt Zenon, soll erst erklären, wie man unendlich viele Strecken hinter sich bringt.',
+    'Die Mathematik zählt heute zusammen: 100 plus 10 plus 1 plus 0,1 und immer so weiter ergibt eine endliche Zahl, 111 Meter und elf Zentimeter. Genau dort zieht Achill vorbei. Gestritten wird trotzdem noch: Beschreibt diese Summe, was der Läufer tut, oder nur, wo er ankommt?'],
+  einwand: 'Aristoteles winkt ab: Uneingeholt bleibt sie nur, solange sie führt. Zenon beschreibt lauter Augenblicke vor dem Überholen und tut dann so, als käme danach keiner mehr.',
+  frage: 'Was ist dir lieber: ein Beweis, den du nicht widerlegen kannst, oder eine Schildkröte, die du überholt hast?',
+  quelle: 'Aristoteles, Physik VI 9, 239b14–29', link: 'https://classics.mit.edu/Aristotle/physics.6.vi.html', verwandt: ['Der Haufen', 'Der Lügner'],
+  bild: { art: 'zeichnung', alt: 'Ein griechischer Krieger mit Helmbusch rennt einer Schildkröte hinterher. Immer wenn er ihren alten Platz erreicht, ist sie ein Stück weiter.', herkunft: 'Eigene Zeichnung' } },
+{ id: 'wissen-03', typ: 'Gedanke', pfad: 'wissen', pfadname: 'Was weiß ich schon?', nr: 4, titel: 'Die Sonne hat nichts versprochen',
+  text: 'Zwei Männer schauen in den Abendhimmel und sind sich völlig sicher: Morgen wird es wieder hell. Frag sie, warum. „War bisher immer so.“ Und warum sollte es so weitergehen? „Weil es bisher immer so weiterging.“ David Hume fiel auf, dass hier niemand etwas beweist. Eine Nacht ohne Morgen ist kein Widerspruch, bloß sehr ungewohnt. Was uns ruhig schlafen lässt, nannte er Gewohnheit.',
+  person: 'David Hume', leben: '1711–1776', wahl: null,
+  tiefer: ['Der Sonnenaufgang ist Humes eigenes Beispiel. Der Satz „Morgen geht die Sonne nicht auf“ ist genauso verständlich wie sein Gegenteil. Bei einem Dreieck mit vier Ecken ist das anders, da stolpert schon der Satz. Über Tatsachen lässt sich deshalb nicht am Schreibtisch entscheiden.',
+    'Naheliegende Rettung: Die Erfahrung zeigt doch, dass die Zukunft der Vergangenheit gleicht. Nur, woher wissen wir das? Aus der Erfahrung. Damit steckt im Beweis schon, was er beweisen soll.',
+    'Hume wird darüber nicht schwermütig. Er beschreibt, was uns tatsächlich führt: Wer oft genug gesehen hat, wie eine Billardkugel die nächste anstößt, erwartet es beim nächsten Mal, ganz ohne Schlussfolgerung. Diese Gewohnheit hält er für die große Lenkerin des Lebens. Ohne sie wüssten wir nichts über das hinaus, was gerade vor uns liegt.'],
+  einwand: 'Die Astronomie zählt keine Sonnenaufgänge. Sie kennt den Grund: Die Erde dreht sich. Das ist mehr als Gewohnheit. Hume würde zurückfragen, woher du weißt, dass sich die Naturgesetze morgen noch daran halten.',
+  frage: 'Worauf verlässt du dich heute, ohne je nach dem Grund gefragt zu haben?',
+  quelle: 'Hume, Eine Untersuchung über den menschlichen Verstand, Abschnitte IV und V', link: 'https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-human-understanding/text/chapter-4', verwandt: ['Das Huhn und der Bauer', 'Schwarze Schwäne suchen'],
+  bild: { art: 'fundstueck', alt: 'Zwei Männer in Mänteln stehen am Waldrand unter einem knorrigen Baum und schauen auf die schmale Mondsichel.', herkunft: 'Caspar David Friedrich, Zwei Männer in Betrachtung des Mondes, ca. 1825–30. The Metropolitan Museum of Art, New York, gemeinfrei', herkunftLink: 'https://www.metmuseum.org/art/collection/search/438417' } },
+];

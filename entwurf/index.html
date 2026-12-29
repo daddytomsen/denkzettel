@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Denkzettel: zwei Richtungen</title>
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{font:16px/1.45 -apple-system,system-ui,sans-serif;background:#8d9496;color:#0f1416;display:flex;flex-direction:column}
+.kopf{display:flex;gap:10px 18px;align-items:center;flex-wrap:wrap;padding:12px 18px;background:#e8eaea}
+.kopf h1{font-size:1rem;margin-right:auto}
+.gruppe{display:flex;border:1px solid #0f1416;border-radius:8px;overflow:hidden}
+.gruppe button{font:inherit;font-weight:600;min-height:44px;padding:0 14px;border:0;background:none;color:inherit;cursor:pointer}
+.gruppe button[aria-pressed=true]{background:#0f1416;color:#fff}
+.buehne{flex:1;min-height:0;display:flex;justify-content:center;gap:48px;padding:22px 18px;overflow:auto}
+figure{display:flex;flex-direction:column;align-items:center;gap:12px}
+figcaption{max-width:390px;background:#e8eaea;padding:8px 12px;border-radius:8px;font-size:.9375rem;order:-1}
+iframe{border:0;display:block;width:390px;height:844px;border-radius:38px;box-shadow:0 0 0 9px #0f1416,0 24px 50px -18px #000a;background:#fff;flex:none}
+.eins figure:not(.an){display:none}
+body.tablet iframe{width:1180px;height:820px;border-radius:22px}
+body.tablet figcaption{max-width:1180px}
+.nur-eins{display:none}.eins .nur-eins{display:flex}
+@media (max-width:480px){.buehne{padding:0}iframe{width:100vw!important;height:100%!important;border-radius:0;box-shadow:none}figure{width:100%;height:100%;gap:0}figcaption,.kopf h1,.geraet{display:none}.kopf{justify-content:center;padding:6px}}
+</style></head><body>
+<header class="kopf"><h1>Denkzettel: zwei Richtungen</h1>
+<div class="gruppe nur-eins" data-g="richtung"><button data-w="a" aria-pressed="true">A Farbbogen</button><button data-w="b" aria-pressed="false">B Karteikasten</button></div>
+<div class="gruppe geraet" data-g="geraet"><button data-w="phone" aria-pressed="true">iPhone</button><button data-w="tablet" aria-pressed="false">iPad quer</button></div>
+<div class="gruppe" data-g="modus"><button data-w="hell" aria-pressed="true">Hell</button><button data-w="dunkel" aria-pressed="false">Dunkel</button></div></header>
+<div class="buehne">
+<figure class="an" data-r="a"><figcaption><b>A, Farbbogen.</b> Jeder Pfad ist ein Bogen farbiges Papier, das Bild geht bis zum Rand.</figcaption><iframe title="Richtung A" src="karte.html?r=a&modus=hell&rahmen"></iframe></figure>
+<figure data-r="b"><figcaption><b>B, Karteikasten.</b> Liniertes Papier, eingeklebtes Bild, farbige Reiter zeigen die sieben Karten von heute.</figcaption><iframe title="Richtung B" src="karte.html?r=b&modus=hell&rahmen"></iframe></figure>
+</div>
+<script>
+const B=document.body,st={richtung:'a',geraet:'phone',modus:'hell'};
+const klein=matchMedia('(max-width:480px)');if(klein.matches)document.querySelectorAll('iframe').forEach(f=>f.src=f.src.replace('&rahmen',''));
+function neu(){B.classList.toggle('tablet',st.geraet==='tablet');document.querySelectorAll('iframe').forEach(f=>f.contentDocument?.body?.toggleAttribute('data-rahmen',!klein.matches&&st.geraet!=='tablet'));B.classList.toggle('eins',st.geraet==='tablet'||innerWidth<900);
+document.querySelectorAll('figure').forEach(f=>f.classList.toggle('an',f.dataset.r===st.richtung));
+document.querySelectorAll('[data-g] button').forEach(b=>b.setAttribute('aria-pressed',st[b.parentElement.dataset.g]===b.dataset.w));
+document.querySelectorAll('iframe').forEach(f=>f.onload=f.onload||neu);document.querySelectorAll('iframe').forEach(f=>f.contentWindow.postMessage({modus:st.modus},location.origin));}
+document.querySelector('.kopf').onclick=e=>{const b=e.target.closest('button');if(b){st[b.parentElement.dataset.g]=b.dataset.w;neu()}};
+addEventListener('resize',neu);neu();
+</script></body></html>

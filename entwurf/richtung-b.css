@@ -1,0 +1,39 @@
+/* Richtung B, „Karteikasten“: linierte Karteikarte, eingeklebtes Bild, farbige Reiter zeigen die heutigen Karten. */
+body[data-r=b]{--f-titel:Besley,serif;--f-text:Literata,serif;--f-ui:Archivo,sans-serif;--g-text:1.0625rem;--rand:20px;--r:3px;--bildhoehe:37%;font-stretch:88%;
+ --grund:#c9d2d4;--papier:#fafbf8;--blatt:#fafbf8;--tinte:#16262d;--rot:#b3263f;--linie:#c4d7e0;--bildgrund:#fafbf8}
+body[data-r=b][data-dunkel]{--grund:#0c1215;--papier:#1c272c;--blatt:#1c272c;--tinte:#e3e9e6;--rot:#c65568;--linie:#32444d;--bildgrund:#1c272c}
+body[data-r=b]{--c-stoa:#5f8fa3;--c-paradox:#e3a900;--c-kopf:#6d9a57;--c-wissen:#9a7cc8;--c-check:#c96f9a}
+[data-r=b] .karte{padding:0 10px}
+[data-r=b] .kartenkopf{display:flex;gap:4px;padding:calc(var(--oben) + 6px) 8px 0;height:calc(var(--oben) + 36px);align-items:flex-end;flex:none}
+[data-r=b] .reiter{flex:1;height:14px;border-radius:5px 5px 0 0;background:var(--c);opacity:.5}
+[data-r=b] .reiter.an{flex:4.5;height:30px;opacity:1;color:#14130f;font-weight:700;font-size:.875rem;display:grid;place-items:center;white-space:nowrap}
+[data-r=b] .reiter.weg{opacity:.22}
+[data-r=b] .zettel{flex:1;min-height:0;display:flex;flex-direction:column;background:var(--papier);border-radius:5px;overflow:hidden;box-shadow:0 1px 2px #0003,0 8px 18px -10px #0006}
+[data-r=b] .bild{margin:12px 12px 0;border-radius:2px;flex-basis:var(--bildhoehe)}
+[data-r=b] .schildchen{padding:12px 0 9px;border-bottom:2px solid var(--rot);margin:0 calc(var(--rand)*-1) 0;padding-inline:var(--rand);max-width:none;background:var(--papier);position:sticky;top:0;z-index:1}
+[data-r=b] .typ{font-size:.8125rem;font-weight:600;display:flex;justify-content:space-between}
+[data-r=b] h1{font-family:var(--f-titel);font-weight:700;font-size:clamp(1.375rem,6.2vw,1.75rem);line-height:1.12;margin-top:2px;letter-spacing:-.01em;text-wrap:balance}
+[data-r=b] .text{--z:1.625rem;font-family:var(--f-text);font-size:var(--g-text);line-height:var(--z);background:repeating-linear-gradient(transparent 0 calc(var(--z) - 1px),var(--linie) calc(var(--z) - 1px) var(--z));margin:0 calc(var(--rand)*-1);padding:0 var(--rand);max-width:none;hyphens:auto}
+[data-r=b] .person{font-size:.9375rem;margin-top:10px}
+[data-r=b] .stand{top:0;left:8px;background:var(--papier);padding:3px 8px 3px 0;line-height:15px}
+[data-r=b] .werkzeug{margin:4px 10px 0}
+[data-r=b] .haupt{font-weight:700;font-size:1rem;padding:0 20px;background:var(--papier);box-shadow:0 1px 2px #0004;border-radius:5px!important}
+[data-r=b] .wahl button{background:var(--papier);border:1px solid var(--tinte);border-radius:3px}
+[data-r=b] .haken{border-left:3px solid var(--rot);padding-left:12px}
+[data-r=b] .blatt{border-radius:6px 6px 0 0}
+[data-r=b] .tief{font-size:1rem}
+[data-r=b] .tief h2{font-weight:700;font-size:1.625rem;padding-bottom:10px;border-bottom:2px solid var(--rot)}
+[data-r=b] .tief .einwand{background:color-mix(in srgb,var(--c) 26%,var(--blatt));padding:12px 14px;border-radius:3px}
+[data-r=b] .tief .mitnehmen{font-family:var(--f-titel);font-size:1.1875rem;line-height:1.4}
+/* Zeichnung */
+[data-r=b] .rennen .f{fill:var(--papier);stroke:var(--tinte);stroke-width:1.9}
+[data-r=b] .rennen .r{stroke:var(--tinte);stroke-width:1.2}
+[data-r=b] .rennen .linie{stroke:var(--rot);stroke-width:2}
+[data-r=b] .rennen .skala,[data-r=b] .rennen .stab{stroke:var(--tinte);stroke-width:1.3}
+[data-r=b] .rennen .tuch{fill:var(--c)}
+[data-r=b] .rennen .busch{fill:var(--c)}
+[data-r=b] .rennen .auge{fill:var(--tinte);stroke:none}
+[data-r=b] .rennen .maeander{display:none}
+[data-r=b] .bild.zeichnung{background:repeating-linear-gradient(var(--papier) 0 21px,var(--linie) 21px 22px)}
+[data-r=b] .voll.gezeichnet{background:repeating-linear-gradient(var(--papier) 0 21px,var(--linie) 21px 22px)}
+@media (min-width:900px){body[data-r=b]{--g-text:1.25rem;--bildhoehe:48%}[data-r=b] h1{font-size:2.25rem}[data-r=b] .text{--z:2rem}}
