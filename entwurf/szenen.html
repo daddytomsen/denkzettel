@@ -1,0 +1,5 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><title>Alle Zeichnungen</title><link rel="stylesheet" href="../css/szenen.css">
+<style>body{margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:#888}div{aspect-ratio:1.1;position:relative;overflow:hidden;background:var(--bildgrund);font:11px sans-serif}</style>
+<script type="module">import {SZENEN,spiele} from '../js/zeichnungen.js';const p=new URLSearchParams(location.search),t=p.get('t')||'1',nur=(p.get('nur')||'').split(',').filter(Boolean),dunkel=p.has('dunkel');
+const F={kopf:dunkel?'#0f2a33 #cfe9ee #7fc3d1 #0f2a33':'#6fb7c6 #0c2229 #eefafc #0c2229',stoa:dunkel?'#2a1608 #f5d3a6 #e8933a #2a1608':'#e8933a #26130a #fff3e2 #26130a',zitat:dunkel?'#0e2a20 #c9ecd9 #63b98f #0e2a20':'#63b98f #0b211a #effaf3 #0b211a'};
+for(const id of (nur.length?nur:Object.keys(SZENEN)))for(const x of t.split(',')){const d=document.createElement('div'),[g,i,s,st]=F[id.split('-')[0]].split(' ');d.style.cssText=`--bildgrund:${g};--tinte:${i};--schild:${s};--schildtinte:${st}`;document.body.append(d);const l=spiele(d,id);l.zeichne(l.dauer*x)}</script></html>

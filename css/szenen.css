@@ -1,0 +1,21 @@
+/* Vasen-Zeichnungen: Farben kommen aus dem Pfad (--tinte, --bildgrund, --schild) */
+.szene{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.szene .f{fill:var(--tinte);stroke:var(--bildgrund);stroke-width:1.3}
+.szene .r,.szene .riss{stroke:var(--bildgrund);stroke-width:1.5}
+.szene .riss{stroke-width:2.6;stroke-linejoin:miter}
+.szene .linie{stroke:var(--tinte);stroke-width:2.5}
+.szene .duenn{stroke-width:1.6}.szene .dick{stroke-width:4}
+.szene .skala{stroke:var(--tinte);stroke-width:1.6}.szene .matt{opacity:.22}
+.szene .leer{fill:none}
+.szene .neu,.szene .gold,.szene .zettel{fill:var(--schild);stroke:var(--tinte);stroke-width:1.6}
+.szene .neu~.r{stroke:var(--bildgrund)}
+.szene [data-t=tuch] .r{stroke:var(--schildtinte,var(--tinte));opacity:.45}
+.szene .zeichen{stroke:var(--schildtinte,var(--tinte));stroke-width:2.4}
+.szene .maeander path{stroke:var(--tinte);stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter}
+.szene .wand{opacity:.26}.szene .wand .f{stroke:none}.szene .wand .r{display:none}
+.szene .flamme{fill:var(--schild);stroke:var(--tinte);stroke-width:1.4}
+.szene .tomate{fill:#c8261c;stroke:var(--tinte);stroke-width:1.6}
+.szene .wasser{fill:var(--bildgrund)}
+.szene .punkt{stroke:none}
+/* Auf der Karte überlappt das Schildchen den unteren Bildrand: Szene etwas anheben */
+.bild .szene{height:calc(100% - 24px)}
